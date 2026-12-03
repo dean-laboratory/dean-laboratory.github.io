@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagora Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav>English | <a href="ko/" hreflang="ko">한국어</a> | <a href="fr/" hreflang="fr">Français</a></nav>
+<h1>Pagora Privacy Policy</h1>
+<p class="meta">Effective date: November 22, 2026</p>
+
+<p>This Privacy Policy describes how the Pagora application for Android (the "Application"), developed by pqzmggg (the "Developer"), handles information in connection with its use. The Application organizes the PDF, EPUB, and ZIP (CBZ) books stored in storage services the user connects (Google Drive, Dropbox, OneDrive, and WebDAV or SFTP servers such as a NAS) into a library and displays them for reading.</p>
+
+<h2>1. Information Collected by the Developer</h2>
+<p>The Developer does not collect, receive, or have access to any personal information of users. The Developer operates no servers for the Application, and the Application requires no account other than the user's own accounts for the storage services the user chooses to connect and, if the user turns on sync across devices, the user's own Google Account. Information described in this Policy is processed on the user's device or exchanged directly between the device and the following parties: the storage services the user connects and, for sync, the user's Google Account (Sections 2 and 3), the AI company the user chooses (Section 5), Google AdMob for the advertising banner (Section 6), and Google Play for purchases (Section 7). The Application contains no analytics or crash reporting components of its own.</p>
+
+<h2>2. Storage Services and Book Data</h2>
+<p>When the user connects a storage service, the Application signs in through that service and receives access limited to what it needs:</p>
+<ol>
+<li>Google Drive: if the user connects Google Drive as a storage service, read-only access to the user's Drive (<code>drive.readonly</code>). If the user turns on sync across devices (Section 3), access to the Application's own hidden app data folder in the user's Google Account (<code>drive.appdata</code>), whether or not Google Drive is connected as a storage service. These two permissions are requested separately. With either, the Application also receives the account's email address (<code>email</code>) to show which Google Account sync uses; it is kept only on the device.</li>
+<li>Dropbox: read access to file metadata and contents and basic account information (<code>files.metadata.read</code>, <code>files.content.read</code>, <code>account_info.read</code>).</li>
+<li>OneDrive: read access to files and basic profile information (<code>Files.Read</code>, <code>User.Read</code>, <code>offline_access</code>).</li>
+<li>WebDAV and SFTP servers: the server address, user name, and password the user enters, and for SFTP the server's host key fingerprint that the user confirms.</li>
+</ol>
+<p>The Application does not receive or store the user's Google, Dropbox, or Microsoft password. Sign-in tokens and the passwords of WebDAV and SFTP servers are encrypted with an Android Keystore key and kept only in the Application's private storage on the device.</p>
+<p>With this access, the Application uses the following data solely to provide its features to the user:</p>
+<ol>
+<li>The names, folder locations, sizes, modification times, checksums, and thumbnail images of PDF, EPUB, and ZIP (CBZ) files, and the names and structure of folders in the folders the user chooses to scan, in order to find books, build the library, and sort books into categories on the device.</li>
+<li>The contents of the files that the user chooses to download, in order to keep them on the device and display their pages. When the user has read most of a volume in a series, the Application may download the next volume of the same series in advance.</li>
+<li>The first part of PDF files and parts of EPUB and ZIP (CBZ) files (for EPUB, the book information such as title, author, and subject, the cover image, and the first part of the text), in order to create cover images and to read the text at the beginning of books for sorting them.</li>
+</ol>
+<p>To sort books whose category cannot be determined from their file names, the Application reads the text at the beginning of the book (text contained in the PDF, the book information and text of the EPUB, or text read from the cover image by on-device text recognition) and may give book titles and this text to an on-device language model that the user chooses to download. This processing takes place entirely on the device; unless the user chooses an external AI (Section 5), titles and text are not transmitted to the Developer or to any other party.</p>
+<p>In Google Drive, the Application looks by default only at files in the user's own My Drive; files and folders that other people have shared with the user are read only when the user selects those folders. The Application does not create, modify, move, or delete the user's book files in any storage service. Book data is requested by the device directly from each storage service and is not transmitted to the Developer.</p>
+<p>The Application's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from storage services is not used for advertising, is not sold, and is not read by any person.</p>
+
+<h2>3. Sync Across Devices (Only When Turned On by the User)</h2>
+<p>The user may turn on sync across devices to keep reading positions, bookmarks, memos on pages, reading history (the time spent reading and the number of new pages seen for each book on each day, and when a book was finished), and book categories the same on the user's other devices. Turning it on requires access to the Application's own hidden app data folder in the user's Google Account (<code>drive.appdata</code>); the user does not need to connect Google Drive as a storage service, and this access does not let the Application see any other files in the user's Google Drive. When sync is on, the Application writes small sync files containing this information (with the file identifiers, names, sizes, and titles of the books and, with categories, the text read from the beginning of those books) to that hidden folder. The records of books in every connected storage service, including Dropbox, OneDrive, WebDAV or SFTP servers, and folders on the device, are kept in this one folder in the user's Google Account. The sync files are kept only in the user's own Google Account, never in a shared drive, and are exchanged only between the user's devices and that folder; they are not sent to the Developer.</p>
+<p>So that the user can see which devices sync with the account and whether another device is classifying books with AI, each device also keeps one small status file in the same hidden folder: the device name set in the phone's settings, the Application version, and, while classifying, how many books are done. Each device writes only its own file, and files of devices that have not synced for 90 days are deleted.</p>
+<p>The user may turn sync off at any time, and may delete the hidden app data in the "Manage apps" settings of Google Drive.</p>
+
+<h2>4. On-Device AI Models</h2>
+<p>When the user chooses, the Application downloads an on-device language model and a list of available models. These downloads contain no information about the user.</p>
+
+<h2>5. External AI (Only When Chosen by the User)</h2>
+<p>On the Application's AI classification screen, the user may add an external AI model with the user's own API key and choose it as the classification model: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google), Grok (xAI), or EXAONE (LG AI Research). This feature is not used by default.</p>
+<ol>
+<li>Information sent: the titles of the books to be classified, part of the text at the beginning of those books (up to 80 characters per book), and the list of categories needed for the request. Account information, the book files themselves, and reading history are not sent.</li>
+<li>Recipient: the API of the company the user has chosen. The device sends requests directly to that company, without passing through the Developer. The information sent is handled under that company's privacy policy (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://x.ai/legal/privacy-policy">xAI</a>, <a href="https://www.lgresearch.ai/">LG AI Research</a>) and the API terms the user has agreed to with that company. Under some free tiers, the company may use what is sent to improve its services (for example, the Gemini API free tier outside the EEA, Switzerland, and the United Kingdom); the Application tells the user this when Gemini is chosen.</li>
+<li>Purpose: to determine the categories of the books. The answers (categories) are stored on the device and, if sync is on, in the sync files described in Section 3.</li>
+<li>API key: encrypted with an Android Keystore key on the device and kept only in the Application's private storage; it is not transmitted to the Developer. Usage is billed to the account of the API key.</li>
+<li>Stopping: the user may at any time switch the classification model back to an on-device model or delete the external AI model, after which no information is sent. When all external AI models of a company are deleted, that company's API key is deleted too.</li>
+</ol>
+
+<h2>6. Advertising (Google AdMob)</h2>
+<p>Unless the user has purchased ad removal (Section 7), the Application shows a banner advertisement at the bottom of its screens using Google AdMob, provided by Google. To show, limit, and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect and process information such as the device's advertising ID, IP address, device and app information, and interactions with ads. This information is sent directly from the device to Google and is not sent to the Developer. The Application does not give AdMob any book data, file names, reading history, or storage account information.</p>
+<ol>
+<li>Consent: in regions where consent is required (such as the European Economic Area, the United Kingdom, and Switzerland), the Application asks for consent through Google's User Messaging Platform before ads are requested, and the user can change the choice at any time in Settings &gt; Ad privacy settings.</li>
+<li>Personalized ads: the user can reset or delete the advertising ID, or opt out of personalized ads, in the device's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
+<li>More information: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ol>
+
+<h2>7. Purchases (Google Play)</h2>
+<p>The user may buy "Pagora Pro", a one-time in-app product that removes the ads and enables memos on pages, through Google Play Billing. Payment is handled entirely by Google Play under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; the Application and the Developer do not receive payment information. The Application asks Google Play only whether the purchase exists for the user's Google account, in order to hide ads and enable Pro features, and keeps the result on the device.</p>
+
+<h2>8. Permissions and Their Purposes</h2>
+<ol>
+<li>Internet access: to sign in to and read from the storage services the user connects, to write sync files when sync is on, to download on-device AI models, to request classification from an external AI when chosen, to show ads, and to check purchases.</li>
+<li>Foreground service (data sync) and notifications: to keep downloading an AI model or classifying the library while the user is in other apps, with a progress notification that includes a Stop button.</li>
+<li>Advertising ID: used by the Google Mobile Ads SDK as described in Section 6.</li>
+<li>Google Play Billing: to buy and check the "Pagora Pro" purchase.</li>
+</ol>
+
+<h2>9. Information Stored on the Device and Its Deletion</h2>
+<p>For its operation, the Application retains the following information solely in the Application's private storage on the user's device:</p>
+<ol>
+<li>The library: the file information described in Section 2, the text at the beginning of books, the categories assigned to each book, reading positions and progress, bookmarks, reading history, and the memos the user writes on pages with the pen and highlighter (Pagora Pro). Memos are not written into the book files; when sync across devices is on, they and the reading history are kept in the sync files described in Section 3 and are not sent to the Developer.</li>
+<li>Books that the user has downloaded and cover images, kept as a cache.</li>
+<li>Settings, connected storage accounts with their encrypted sign-in tokens and passwords, the external AI settings and encrypted API keys, the ad consent choice, and whether ad removal has been purchased.</li>
+</ol>
+<p>Application backup is disabled, and this information is therefore not copied to any cloud backup. The user may delete downloaded books at any time on the Downloads page (the menu at the top right of the library), may disconnect a storage service (which removes its books and records from the device, except the reading history, which stays for the reading statistics), and may delete all information at any time by clearing the Application's storage or by uninstalling the Application. Books that are no longer found in storage are removed from the library 30 days after they disappear.</p>
+
+<h2>10. Revoking Access</h2>
+<p>The user may disconnect any storage service within the Application at any time. The user may also revoke the Application's access on the <a href="https://myaccount.google.com/permissions">Google Account third-party access page</a>, in <a href="https://www.dropbox.com/account/connected_apps">Dropbox connected apps</a>, or on the <a href="https://account.live.com/consent/Manage">Microsoft account apps and services page</a>.</p>
+
+<h2>11. Disclosure to Third Parties</h2>
+<p>The Developer does not provide, sell, or transfer any information to third parties. Information is exchanged directly between the device and only the parties described in this Policy: the storage services the user connects, the AI company the user chooses (Section 5), Google AdMob (Section 6), and Google Play (Section 7), each under its own privacy policy.</p>
+
+<h2>12. Children</h2>
+<p>The Application is not directed at children, and the Developer does not collect information from any person, including children.</p>
+
+<h2>13. Changes to This Policy</h2>
+<p>Any amendment to this Privacy Policy will be published on this page together with its effective date.</p>
+
+<h2>14. Contact</h2>
+<p>Inquiries concerning this Privacy Policy may be directed to <a href="mailto:pqzmggg@gmail.com">pqzmggg@gmail.com</a>.</p>
+</main>
+</body>
+</html>

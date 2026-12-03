@@ -8,4 +8,12 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
 - `pagora/`: Pagora 소개 페이지 (영어, `ko/` 한국어). Google OAuth 동의 화면의 애플리케이션 홈페이지: 앱 기능, Google 사용자 데이터 사용(권한과 이유, Limited Use), 개인정보처리방침 링크
 - `pagora/terms/`: Pagora 서비스 약관 (영어, `pagora/ko/terms/` 한국어). Google OAuth 동의 화면의 서비스 약관 링크
 - `google87c06ba9f7072a46.html`: Google Search Console 소유권 확인 파일. 예전 주소(`dean-laboratory.github.io`)를 Search Console 에서 확인할 때 쓴 것. 새 도메인은 Search Console 의 도메인 속성(`dean-lab.com`, DNS TXT)으로 확인한다
-- 앱별 개인정보처리방침은 각 저장소의 Pages 에 있다 (예: https://apps.dean-lab.com/pagora-privacy/)
+- `pagora/privacy/`, `keymahub/privacy/`, `chatterbug/privacy/`: 앱별 개인정보처리방침. 앱 설정 화면, Play Console, Google OAuth 동의 화면에 이 주소를 넣는다
+  - Pagora: 영어 기준 (`ko/`, `fr/`). 고칠 때 세 언어를 함께 고친다
+  - KeymaHub: 영어 (`ko/`)
+  - Chatterbug: 한국어 기준 (`en/`, `ja/`). 시행일 7일 전에 공개한다
+- `pagora/models.json`: Pagora 기기 안 AI 모델 목록. 앱이 하루 한 번 받는다
+  - `id` 는 모델이 바뀔 때마다 바꾼다 (예전 `id` 로 분류한 책은 다시 분류한다). `url` 은 https, `sha256` 은 파일의 소문자 hex
+  - `minAppVersion` 은 앱 versionCode, `priority` 는 여러 모델 중 고를 때 쓴다
+- `pagora-privacy/`, `keymahub-privacy/`, `chatterbug-privacy/`: 예전 앱별 저장소(Pages)의 주소. 설치된 예전 버전 앱과 이미 등록된 외부 주소를 위해 새 주소로 넘겨 주는 페이지만 둔다
+  - `pagora-privacy/models.json` 은 1.0.2 이하 앱이 받는 주소라 넘길 수 없어 복사본을 둔다. `pagora/models.json` 을 고치면 이 파일도 똑같이 고친다
