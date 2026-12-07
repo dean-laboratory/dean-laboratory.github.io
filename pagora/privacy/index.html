@@ -10,12 +10,12 @@
 <main>
 <nav>English | <a href="ko/" hreflang="ko">한국어</a> | <a href="fr/" hreflang="fr">Français</a></nav>
 <h1>Pagora Privacy Policy</h1>
-<p class="meta">Effective date: November 22, 2026</p>
+<p class="meta">Effective date: December 7, 2026</p>
 
 <p>This Privacy Policy describes how the Pagora application for Android (the "Application"), developed by pqzmggg (the "Developer"), handles information in connection with its use. The Application organizes the PDF, EPUB, and ZIP (CBZ) books stored in storage services the user connects (Google Drive, Dropbox, OneDrive, and WebDAV or SFTP servers such as a NAS) into a library and displays them for reading.</p>
 
 <h2>1. Information Collected by the Developer</h2>
-<p>The Developer does not collect, receive, or have access to any personal information of users. The Developer operates no servers for the Application, and the Application requires no account other than the user's own accounts for the storage services the user chooses to connect and, if the user turns on sync across devices, the user's own Google Account. Information described in this Policy is processed on the user's device or exchanged directly between the device and the following parties: the storage services the user connects and, for sync, the user's Google Account (Sections 2 and 3), the AI company the user chooses (Section 5), Google AdMob for the advertising banner (Section 6), and Google Play for purchases (Section 7). The Application contains no analytics or crash reporting components of its own.</p>
+<p>The Developer does not collect, receive, or have access to any personal information of users, except classification reports that the user chooses to send (Section 10). The Developer operates no servers for the Application, and the Application requires no account other than the user's own accounts for the storage services the user chooses to connect and, if the user turns on sync across devices, the user's own Google Account. Information described in this Policy is processed on the user's device or exchanged directly between the device and the following parties: the storage services the user connects and, for sync, the user's Google Account (Sections 2 and 3), the AI company the user chooses (Section 5), Google AdMob for the advertising banner (Section 6), Google Play for purchases (Section 7), and, only when the user sends one, the Developer, who receives classification reports by email (Section 10). The Application contains no analytics or crash reporting components of its own.</p>
 
 <h2>2. Storage Services and Book Data</h2>
 <p>When the user connects a storage service, the Application signs in through that service and receives access limited to what it needs:</p>
@@ -32,9 +32,10 @@
 <li>The contents of the files that the user chooses to download, in order to keep them on the device and display their pages. When the user has read most of a volume in a series, the Application may download the next volume of the same series in advance.</li>
 <li>The first part of PDF files and parts of EPUB and ZIP (CBZ) files (for EPUB, the book information such as title, author, and subject, the cover image, and the first part of the text), in order to create cover images and to read the text at the beginning of books for sorting them.</li>
 </ol>
-<p>To sort books whose category cannot be determined from their file names, the Application reads the text at the beginning of the book (text contained in the PDF, the book information and text of the EPUB, or text read from the cover image by on-device text recognition) and may give book titles and this text to an on-device language model that the user chooses to download. This processing takes place entirely on the device; unless the user chooses an external AI (Section 5), titles and text are not transmitted to the Developer or to any other party.</p>
-<p>In Google Drive, the Application looks by default only at files in the user's own My Drive; files and folders that other people have shared with the user are read only when the user selects those folders. The Application does not create, modify, move, or delete the user's book files in any storage service. Book data is requested by the device directly from each storage service and is not transmitted to the Developer.</p>
-<p>The Application's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from storage services is not used for advertising, is not sold, and is not read by any person.</p>
+<p>To sort books whose category cannot be determined from their file names, the Application reads the text at the beginning of the book (text contained in the PDF, the book information and text of the EPUB, or text read from the cover image by on-device text recognition) and may give book titles and this text to an on-device language model that the user chooses to download. This processing takes place entirely on the device; unless the user chooses an external AI (Section 5) or sends a classification report (Section 10), titles and text are not transmitted to the Developer or to any other party.</p>
+<p>In Google Drive, the Application looks by default only at files in the user's own My Drive; files and folders that other people have shared with the user are read only when the user selects those folders. The Application does not create, modify, move, or delete the user's book files in any storage service. Book data is requested by the device directly from each storage service and is not transmitted to the Developer, except in a classification report the user sends (Section 10).</p>
+<p>The Application's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from storage services is not used for advertising, is not sold, and is not read by any person unless the user sends it to the Developer in a classification report (Section 10).</p>
+<p>Google user data, whether raw or aggregated and anonymized, is not used to develop, improve, or train generalized AI or machine learning models. The Application does not train the on-device language model (Section 4); the words it learns from the user's library to sort books stay on the device and are used only to sort that user's books.</p>
 
 <h2>3. Sync Across Devices (Only When Turned On by the User)</h2>
 <p>The user may turn on sync across devices to keep reading positions, bookmarks, memos on pages, reading history (the time spent reading and the number of new pages seen for each book on each day, and when a book was finished), and book categories the same on the user's other devices. Turning it on requires access to the Application's own hidden app data folder in the user's Google Account (<code>drive.appdata</code>); the user does not need to connect Google Drive as a storage service, and this access does not let the Application see any other files in the user's Google Drive. When sync is on, the Application writes small sync files containing this information (with the file identifiers, names, sizes, and titles of the books and, with categories, the text read from the beginning of those books) to that hidden folder. The records of books in every connected storage service, including Dropbox, OneDrive, WebDAV or SFTP servers, and folders on the device, are kept in this one folder in the user's Google Account. The sync files are kept only in the user's own Google Account, never in a shared drive, and are exchanged only between the user's devices and that folder; they are not sent to the Developer.</p>
@@ -82,19 +83,33 @@
 </ol>
 <p>Application backup is disabled, and this information is therefore not copied to any cloud backup. The user may delete downloaded books at any time on the Downloads page (the menu at the top right of the library), may disconnect a storage service (which removes its books and records from the device, except the reading history, which stays for the reading statistics), and may delete all information at any time by clearing the Application's storage or by uninstalling the Application. Books that are no longer found in storage are removed from the library 30 days after they disappear.</p>
 
-<h2>10. Revoking Access</h2>
+<h2>10. Classification Reports (Only When Sent by the User)</h2>
+<p>From "Help improve classification" in Settings or on the AI classification screen, the user can send the Developer a report of how books were classified and ask for misclassified books to be fixed. A report is sent only when the user chooses to send it.</p>
+<ol>
+<li>How it is sent: the Application does not send the report itself. It opens a new email in the user's email app, addressed to the Developer, with the report attached as a Markdown file. The user reviews the recipient, message, and attachment in the email app and decides whether to send it. The email goes through the user's email service to the Developer's email account (Gmail), with the user's email address as the sender.</li>
+<li>Always included: for the books the user selects (books that need checking, or all books), the title and file name, the category chosen by the rules and by AI, the AI's answer, and the reasons a book needs checking; a summary of the library's categories and the words learned from the library; the app version, device manufacturer and model, Android version, display language, and the AI engine used for classification; the time taken by sync requests; the type and in-app account identifier of storage services that do not support partial reads (not their address or account name); the titles of books whose front text was slow to read or could not be read; and any message the user writes.</li>
+<li>Included only if the user chooses: the folder paths of the books (on by default), and the text read from the beginning of the books (off by default; text from files classified as documents is never included).</li>
+<li>Never included: storage addresses and account names, sign-in tokens, passwords, API keys, book files, reading positions and reading history, and memos.</li>
+<li>Purpose: the Developer uses reports only to improve the Application's classification rules and AI classification instructions. Reports are not used for advertising, are not sold, are not provided to third parties, and are not used to train AI or machine learning models.</li>
+<li>Retention and deletion: reports are kept only in the Developer's email account, deleted once they have been used to improve classification, and in any case kept no longer than one year after receipt. The Developer deletes a report immediately at the user's request to the address in Section 16.</li>
+</ol>
+
+<h2>11. Security</h2>
+<p>Communication between the Application and Google, the storage services, AI companies, and the advertising and purchase services is encrypted with HTTPS (TLS), and communication with SFTP servers is encrypted with SSH. Communication with a WebDAV server that the user enters with an http address (such as a NAS at home) is not encrypted. Sign-in tokens, server passwords, and API keys are encrypted with an Android Keystore key and kept only in the Application's private storage on the device. The Developer operates no servers for the Application and therefore holds no store of user information; classification reports (Section 10) are kept only in the Developer's email account.</p>
+
+<h2>12. Revoking Access</h2>
 <p>The user may disconnect any storage service within the Application at any time. The user may also revoke the Application's access on the <a href="https://myaccount.google.com/permissions">Google Account third-party access page</a>, in <a href="https://www.dropbox.com/account/connected_apps">Dropbox connected apps</a>, or on the <a href="https://account.live.com/consent/Manage">Microsoft account apps and services page</a>.</p>
 
-<h2>11. Disclosure to Third Parties</h2>
-<p>The Developer does not provide, sell, or transfer any information to third parties. Information is exchanged directly between the device and only the parties described in this Policy: the storage services the user connects, the AI company the user chooses (Section 5), Google AdMob (Section 6), and Google Play (Section 7), each under its own privacy policy.</p>
+<h2>13. Disclosure to Third Parties</h2>
+<p>The Developer does not provide, sell, or transfer any information to third parties. Information is exchanged directly between the device and only the parties described in this Policy: the storage services the user connects, the AI company the user chooses (Section 5), Google AdMob (Section 6), and Google Play (Section 7), each under its own privacy policy. When the user sends a classification report (Section 10), the email travels through the user's email service to the Developer.</p>
 
-<h2>12. Children</h2>
-<p>The Application is not directed at children, and the Developer does not collect information from any person, including children.</p>
+<h2>14. Children</h2>
+<p>The Application is not directed at children, and the Developer does not collect information from any person, including children, other than classification reports that users choose to send (Section 10).</p>
 
-<h2>13. Changes to This Policy</h2>
+<h2>15. Changes to This Policy</h2>
 <p>Any amendment to this Privacy Policy will be published on this page together with its effective date.</p>
 
-<h2>14. Contact</h2>
+<h2>16. Contact</h2>
 <p>Inquiries concerning this Privacy Policy may be directed to <a href="mailto:pqzmggg@gmail.com">pqzmggg@gmail.com</a>.</p>
 </main>
 </body>
