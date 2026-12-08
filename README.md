@@ -7,6 +7,7 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
 - `index.html`: 앱 목록과 개인정보처리방침 링크
 - `pagora/`: Pagora 소개 페이지 (영어, `ko/` 한국어). Google OAuth 동의 화면의 애플리케이션 홈페이지: 앱 기능, Google 사용자 데이터 사용(권한과 이유, Limited Use), 개인정보처리방침 링크
 - `pagora/terms/`: Pagora 서비스 약관 (영어, `pagora/ko/terms/` 한국어). Google OAuth 동의 화면의 서비스 약관 링크
+- `.well-known/microsoft-identity-association.json`: Microsoft Entra 게시자 도메인 확인 파일. Pagora OneDrive 앱 등록(Application ID)의 게시자 도메인을 `apps.dean-lab.com` 으로 확인할 때 쓴다. `.nojekyll` 이 있어야 `.well-known` 폴더가 배포된다
 - `google87c06ba9f7072a46.html`: Google Search Console 소유권 확인 파일. 예전 주소(`dean-laboratory.github.io`)를 Search Console 에서 확인할 때 쓴 것. 새 도메인은 Search Console 의 도메인 속성(`dean-lab.com`, DNS TXT)으로 확인한다
 - `pagora/privacy/`, `keymahub/privacy/`, `chatterbug/privacy/`: 앱별 개인정보처리방침. 앱 설정 화면, Play Console, Google OAuth 동의 화면에 이 주소를 넣는다
   - Pagora: 영어 기준 (`ko/`, `fr/`). 고칠 때 세 언어를 함께 고친다
