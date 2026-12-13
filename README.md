@@ -15,9 +15,6 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
   - Pagora: 영어 기준 (`ko/`, `fr/`). 고칠 때 세 언어를 함께 고친다
   - KeymaHub: 영어 (`ko/`)
   - Chatterbug: 한국어 기준 (`en/`, `ja/`). 시행일 7일 전에 공개한다
-- `pagora/drive-picker/`: Pagora 앱이 브라우저로 여는 Google Drive 책 고르기 페이지 (Google Picker). 앱은 drive.file 권한만 쓰므로 사용자가 여기서 고른 파일만 열 수 있다
-  - `picker.js` 의 `PROJECT_NUMBER`(Google Cloud 프로젝트 번호)와 `API_KEY`(Picker API 와 이 사이트 주소로만 제한한 브라우저 API 키)를 채워야 동작한다
-  - 고른 파일 ID 는 `app.pagora.drive://picked` 주소로 앱에 돌려준다. 검색에 나오지 않게 `noindex`
 - `pagora/models.json`: Pagora 기기 안 AI 모델 목록. 앱이 하루 한 번 받는다
   - `id` 는 모델이 바뀔 때마다 바꾼다 (예전 `id` 로 분류한 책은 다시 분류한다). `url` 은 https, `sha256` 은 파일의 소문자 hex
   - `minAppVersion` 은 앱 versionCode, `priority` 는 여러 모델 중 고를 때 쓴다
