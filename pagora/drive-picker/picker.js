@@ -93,9 +93,7 @@
       .setMimeTypes(BOOK_TYPES)
       .setIncludeFolders(true)
       .setSelectFolderEnabled(false)
-      // 목록 보기는 Ctrl/Shift 클릭으로만 여러 개를 고를 수 있어 터치 화면에서는 한 권씩만 골라진다.
-      // 격자 보기는 누를 때마다 선택이 더해지고 빠진다
-      .setMode(google.picker.DocsViewMode.GRID);
+      .setMode(google.picker.DocsViewMode.LIST);
     return configure ? configure(v) : v;
   }
 
