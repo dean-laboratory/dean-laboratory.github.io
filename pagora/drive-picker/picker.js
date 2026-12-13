@@ -105,7 +105,9 @@
       .setLocale(lang)
       .enableFeature(google.picker.Feature.MULTISELECT_ENABLED)
       .enableFeature(google.picker.Feature.NAV_HIDDEN)
-      .setCallback(onPicked);
+      .setCallback(onPicked)
+      // 창 크기는 index.html 의 CSS 가 화면 전체로 맞춘다. 여기서는 가장 크게 청한다
+      .setSize(Math.max(window.innerWidth, 566), Math.max(window.innerHeight, 350));
     if (ids) {
       // 서재에 있던 책 다시 고르기: 그 파일만 보여 준다
       builder.addView(view(function (v) { return v.setFileIds(ids); }));
