@@ -19,7 +19,7 @@
   // Google Cloud 프로젝트 번호와 Picker API 전용 브라우저 API 키.
   // 키는 공개 값이라 여기 둔다. Cloud Console 에서 Picker API 와 apps.dean-lab.com 에서만 쓰도록 제한한다.
   var PROJECT_NUMBER = '';
-  var API_KEY = '';
+  var API_KEY = 'AIzaSyAws6nw6iC_Js5nYUgHrhdlrbimvUtAfc8';
 
   var PACKAGES = ['app.pagora.android', 'app.pagora.android.dev'];
   var SCHEME = 'app.pagora.drive';
