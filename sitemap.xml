@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://apps.dean-lab.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/keymahub/</loc>
@@ -24,12 +24,14 @@
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/keymahub/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/keymahub/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/keymahub/privacy/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/keymahub/privacy/ko/</loc>
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/keymahub/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/keymahub/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/keymahub/privacy/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/pagora/</loc>
@@ -48,29 +50,63 @@
   <url>
     <loc>https://apps.dean-lab.com/pagora/privacy/</loc>
     <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/pagora/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/pagora/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://apps.dean-lab.com/pagora/privacy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/pagora/privacy/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/pagora/privacy/ko/</loc>
     <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/pagora/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/pagora/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://apps.dean-lab.com/pagora/privacy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/pagora/privacy/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/pagora/privacy/fr/</loc>
     <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/pagora/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/pagora/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://apps.dean-lab.com/pagora/privacy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/pagora/privacy/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/pagora/terms/</loc>
     <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/pagora/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/pagora/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/pagora/terms/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/pagora/ko/terms/</loc>
     <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://apps.dean-lab.com/chatterbug/privacy/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/pagora/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/pagora/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/pagora/terms/"/>
   </url>
   <url>
     <loc>https://apps.dean-lab.com/chatterbug/privacy/</loc>
     <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/chatterbug/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://apps.dean-lab.com/chatterbug/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
+  </url>
+  <url>
+    <loc>https://apps.dean-lab.com/chatterbug/privacy/en/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/chatterbug/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://apps.dean-lab.com/chatterbug/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
+  </url>
+  <url>
+    <loc>https://apps.dean-lab.com/chatterbug/privacy/ja/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/chatterbug/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://apps.dean-lab.com/chatterbug/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/chatterbug/privacy/en/"/>
   </url>
 </urlset>
