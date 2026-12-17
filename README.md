@@ -18,4 +18,4 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
 - `pagora/models.json`: Pagora 기기 안 AI 모델 목록. 앱이 하루 한 번 받는다
   - `id` 는 모델이 바뀔 때마다 바꾼다 (예전 `id` 로 분류한 책은 다시 분류한다). `url` 은 https, `sha256` 은 파일의 소문자 hex
   - `minAppVersion` 은 앱 versionCode, `priority` 는 여러 모델 중 고를 때 쓴다
-- `keymahub-privacy/`, `chatterbug-privacy/`: 예전 앱별 저장소(Pages)의 주소. 설치된 예전 버전 앱과 이미 등록된 외부 주소를 위해 새 주소로 넘겨 주는 페이지만 둔다
+- `chatterbug-privacy/`: 예전 앱별 저장소(Pages)의 주소. 설치된 예전 버전 앱과 이미 등록된 외부 주소를 위해 새 주소로 넘겨 주는 페이지만 둔다
