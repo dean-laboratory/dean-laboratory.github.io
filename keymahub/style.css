@@ -3,6 +3,7 @@
   --bg:#F7F5F0; --surface:#FFFFFF; --hero:#F1ECE0; --fg:#1B1B1B; --muted:#5E584E;
   --accent:#8A6A2F; --accent-soft:#EADFC6; --line:#E1DCD1; --chip:#EFEBE1;
   --btn-bg:#1B1B1B; --btn-fg:#F7F5F0;
+  --accent-ink:#5C4519; --line-strong:#C9C2B4; --pill:#E6E0D3; --shadow:rgba(60,45,20,.10);
   --display:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;
 }
@@ -10,11 +11,13 @@
   --bg:#1B1A18; --surface:#232220; --hero:#201F1C; --fg:#EDE9E0; --muted:#A59F94;
   --accent:#E8C27A; --accent-soft:#3A3226; --line:#34322D; --chip:#2A2824;
   --btn-bg:#E8C27A; --btn-fg:#1B1B1B; color-scheme:dark;
+  --accent-ink:#E8C27A; --line-strong:#4A4741; --pill:#2A2824; --shadow:rgba(0,0,0,.35);
 }}
 :root[data-theme="dark"]{
   --bg:#1B1A18; --surface:#232220; --hero:#201F1C; --fg:#EDE9E0; --muted:#A59F94;
   --accent:#E8C27A; --accent-soft:#3A3226; --line:#34322D; --chip:#2A2824;
   --btn-bg:#E8C27A; --btn-fg:#1B1B1B; color-scheme:dark;
+  --accent-ink:#E8C27A; --line-strong:#4A4741; --pill:#2A2824; --shadow:rgba(0,0,0,.35);
 }
 *{ box-sizing:border-box; }
 body{ margin:0; background:var(--bg); color:var(--fg); font-family:var(--body); line-height:1.6;
@@ -70,6 +73,38 @@ section{ padding-block:56px; }
 .closing h2{ font-size:30px; margin:0 0 8px; }
 .closing p{ color:var(--muted); margin:0 0 24px; }
 
+/* companion: 폰 앱을 넓혀 주는 데스크톱 앱 소개. 플랫폼 버튼은 Windows만 링크, 나머지는 준비 중 */
+.companion{ background:var(--hero); border-radius:20px; padding:40px; display:flex; flex-wrap:wrap; gap:32px; align-items:center; }
+.companion .copy{ flex:1 1 585px; min-width:0; display:flex; flex-direction:column; gap:18px; }
+.companion .eyebrow{ margin:0; }
+.companion h2{ font-size:30px; line-height:1.15; margin:0; }
+.companion .lead{ color:var(--muted); margin:0; }
+.feats{ list-style:none; padding:0; margin:4px 0 0; display:flex; flex-direction:column; gap:14px; }
+.feats li{ display:flex; gap:14px; align-items:flex-start; }
+.feats .ic{ flex:none; width:36px; height:36px; border-radius:10px; background:var(--accent-soft); display:grid; place-items:center; }
+.feats .ic svg{ width:20px; height:20px; stroke:var(--accent); }
+.feats strong{ font-weight:600; }
+.companion .d{ color:var(--muted); }
+.platforms{ display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.plat{ display:inline-flex; align-items:center; gap:7px; min-height:48px; padding:8px 11px; border-radius:14px; white-space:nowrap;
+  font-family:var(--display); font-size:16px; font-weight:600; text-decoration:none; }
+.plat svg{ width:20px; height:20px; flex:none; }
+.plat .name{ display:flex; flex-direction:column; line-height:1.2; }
+.plat .name small{ font-family:var(--body); font-size:12px; font-weight:400; opacity:.8; }
+.plat .badge{ font-family:var(--body); font-size:12px; font-weight:500; padding:2px 7px; border-radius:10px; }
+.plat.live{ background:var(--btn-bg); color:var(--btn-fg); }
+.plat.live svg{ stroke:var(--btn-fg); }
+.plat.live .badge{ font-size:11px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; background:var(--accent-soft); color:var(--accent-ink); }
+.plat.soon{ border:1px dashed var(--line-strong); color:var(--muted); }
+.plat.soon svg{ stroke:var(--muted); }
+.plat.soon .badge{ background:var(--pill); }
+.companion .req{ font-size:14px; color:var(--muted); margin:0; }
+.companion figure{ flex:1 1 280px; min-width:0; max-width:360px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+.companion figure img{ display:block; width:100%; max-width:300px; height:auto; margin:0 auto; border-radius:14px; box-shadow:0 0 0 1px var(--line), 0 18px 40px var(--shadow); }
+.toast{ align-self:flex-end; max-width:100%; margin:0; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 14px;
+  display:flex; align-items:center; gap:10px; font-size:13px; box-shadow:0 10px 24px var(--shadow); }
+.toast svg{ width:16px; height:16px; flex:none; stroke:var(--accent); }
+
 footer{ border-top:1px solid var(--line); }
 .foot{ padding-block:28px 40px; color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between; }
 
@@ -79,4 +114,7 @@ footer{ border-top:1px solid var(--line); }
   .hero figure{ order:-1; }
   .grid{ grid-template-columns:1fr; }
   .band{ grid-template-columns:1fr; padding:28px; }
+  .companion{ padding:28px; gap:32px; }
+  .platforms{ flex-direction:column; }
+  .companion h2{ font-size:26px; }
 }
