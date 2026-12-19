@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KeymaHub Companion for Linux</title>
+<meta name="description" content="Install KeymaHub Companion on Ubuntu, Debian, Linux Mint, Pop!_OS and other Linux distributions to share the clipboard with your KeymaHub phone and paste text exactly.">
+<link rel="canonical" href="https://apps.dean-lab.com/keymahub/companion/linux/">
+<link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/keymahub/companion/linux/">
+<link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/keymahub/companion/linux/ko/">
+<link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/keymahub/companion/linux/">
+<link rel="icon" href="../../icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KeymaHub">
+<meta property="og:title" content="KeymaHub Companion for Linux">
+<meta property="og:description" content="Install KeymaHub Companion on Ubuntu, Debian, Linux Mint, Pop!_OS and other Linux distributions to share the clipboard with your KeymaHub phone and paste text exactly.">
+<meta property="og:url" content="https://apps.dean-lab.com/keymahub/companion/linux/">
+<meta property="og:image" content="https://apps.dean-lab.com/keymahub/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="gutter"><div class="wrap top">
+  <a class="brand home" href="../../">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#E8C27A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h12"/></svg></span>
+    KeymaHub
+  </a>
+  <a class="lang" href="ko/" hreflang="ko">한국어</a>
+</div></header>
+
+<div class="hero"><div class="gutter"><div class="wrap install-in">
+  <div class="copy">
+    <a class="back" href="../../#companion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>KeymaHub</a>
+    <div class="kicker"><p class="eyebrow">KeymaHub Companion</p><span class="pill">Beta</span></div>
+    <h1>Install KeymaHub Companion on Linux</h1>
+    <p class="sub">A free app that extends KeymaHub on the computer you control. It shares the clipboard both ways and pastes text exactly. You need KeymaHub on your Android phone.</p>
+    <ul class="facts"><li>Version 0.1.1</li><li>x86_64</li><li>Free</li></ul>
+  </div>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../../images/flyout-en-dark.png">
+      <img src="../../images/flyout-en-light.png" width="340" height="460" alt="KeymaHub Companion window: on, My Phone connected, response 32 ms, battery 87%">
+    </picture>
+  </figure>
+</div></div></div>
+
+<main class="gutter"><div class="wrap install">
+
+  <section id="apt">
+    <div class="head"><h2>Ubuntu, Debian, Linux Mint, Pop!_OS</h2><span class="pill">Recommended</span></div>
+    <p class="lead">Add the KeymaHub Companion APT repository once. Updates then arrive with your other system updates.</p>
+    <div class="panel">
+      <ol class="steps">
+          <li><p>Add the signing key</p><div class="cmd"><pre>sudo curl -fsSLo /usr/share/keyrings/keymahub-companion-archive-keyring.gpg https://packages.dean-lab.com/keymahub-companion/keymahub-companion-archive-keyring.gpg</pre><button type="button" class="copy" aria-label="Copy: Add the signing key"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div></li>
+          <li><p>Add the repository</p><div class="cmd"><pre>printf 'Types: deb\nURIs: https://packages.dean-lab.com/keymahub-companion\nSuites: stable\nComponents: main\nArchitectures: amd64\nSigned-By: /usr/share/keyrings/keymahub-companion-archive-keyring.gpg\n' | sudo tee /etc/apt/sources.list.d/keymahub-companion.sources &gt; /dev/null</pre><button type="button" class="copy" aria-label="Copy: Add the repository"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div></li>
+          <li><p>Install</p><div class="cmd"><pre>sudo apt update &amp;&amp; sudo apt install keymahub-companion</pre><button type="button" class="copy" aria-label="Copy: Install"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div></li>
+      </ol>
+      <div class="sep">
+        <p class="note">Signed with key <code class="inline">C6D6 F4C8 A37F D116 43B2 4C54 1773 32E9 266E FCEE</code></p>
+        <p class="note">Ubuntu 24.04, Debian 13, Linux Mint 22, Pop!_OS 24.04 or newer.</p>
+      </div>
+    </div>
+    <div class="alt">
+      <div><p><strong>Prefer a file?</strong></p><p>Download the .deb and open it, or install it with <code class="inline">sudo apt install ./KeymaHub-Companion-&lt;version&gt;-amd64.deb</code>. It adds the same repository, so updates still come through apt.</p></div>
+      <a class="dl ghost" href="https://github.com/dean-laboratory/keymahub-companion-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download .deb</a>
+    </div>
+  </section>
+
+  <section id="other">
+    <h2>Other distributions</h2>
+    <p class="lead">For Fedora, Arch and other distributions, use the AppImage. It runs without installing.</p>
+    <div class="panel">
+      <div class="row"><h3>AppImage</h3><a class="dl" href="https://github.com/dean-laboratory/keymahub-companion-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download AppImage</a></div>
+      <p class="note">Make the file executable and run it.</p>
+      <div class="cmd"><pre>chmod +x KeymaHub-Companion-0.1.1-x86_64.AppImage
+./KeymaHub-Companion-0.1.1-x86_64.AppImage</pre><button type="button" class="copy" aria-label="Copy: AppImage"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div>
+      <p class="note">Needs glibc 2.39 or later, such as Fedora 40 or Debian 13 and newer.</p>
+      <p class="note sep">A test Flatpak bundle is also available: <code class="inline">flatpak install --user KeymaHub-Companion-0.1.1-x86_64.flatpak</code></p>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>After installing</h2>
+    <ol class="after">
+      <li><h3>Open the app</h3><p>Find KeymaHub Companion in your app menu. It keeps running in the system tray when you close the window.</p></li>
+      <li><h3>Allow remote interaction</h3><p>On GNOME, such as Ubuntu and Fedora, a Remote Desktop dialog appears the first time you control this computer. Turn on Allow Remote Interaction and select Share.</p></li>
+      <li><h3>Turn on clipboard sharing</h3><p>In KeymaHub on your phone, go to Menu, Settings, Clipboard and turn on Clipboard sharing.</p></li>
+    </ol>
+    <p class="small">Needs KeymaHub for Android 1.2.0 or later, Bluetooth LE on this computer with the BlueZ service running, and this computer paired with your phone.</p>
+  </section>
+
+  <section id="remove">
+    <h2>Remove</h2>
+    <p class="small">Removing the package also removes the repository. <code class="inline">sudo apt remove keymahub-companion</code></p>
+  </section>
+
+</div></main>
+
+<footer class="gutter"><div class="wrap foot">
+  <span>Dean Laboratory</span>
+  <span><a href="../../../">apps.dean-lab.com</a>, <a href="../../privacy/">Privacy Policy</a></span>
+</div></footer>
+
+<script>
+// 복사 버튼: 같은 줄의 명령을 클립보드에 넣는다. 안 되면 명령을 선택해 두어 직접 복사하게 한다.
+document.querySelectorAll('.cmd .copy').forEach(function (btn) {
+  var label = btn.querySelector('span');
+  var idle = label.textContent;
+  btn.addEventListener('click', function () {
+    var pre = btn.parentNode.querySelector('pre');
+    var done = function () { label.textContent = 'Copied'; setTimeout(function () { label.textContent = idle; }, 1500); };
+    var select = function () { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    if (navigator.clipboard) navigator.clipboard.writeText(pre.textContent).then(done, select); else select();
+  });
+});
+</script>
+</body>
+</html>
