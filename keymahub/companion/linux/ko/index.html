@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linux용 KeymaHub Companion</title>
+<meta name="description" content="Ubuntu, Debian, Linux Mint, Pop!_OS 등 Linux에 KeymaHub Companion을 설치해 KeymaHub 폰과 클립보드를 공유하고 텍스트를 정확하게 붙여넣으세요.">
+<link rel="canonical" href="https://apps.dean-lab.com/keymahub/companion/linux/ko/">
+<link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/keymahub/companion/linux/">
+<link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/keymahub/companion/linux/ko/">
+<link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/keymahub/companion/linux/">
+<link rel="icon" href="../../../icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KeymaHub">
+<meta property="og:title" content="Linux용 KeymaHub Companion">
+<meta property="og:description" content="Ubuntu, Debian, Linux Mint, Pop!_OS 등 Linux에 KeymaHub Companion을 설치해 KeymaHub 폰과 클립보드를 공유하고 텍스트를 정확하게 붙여넣으세요.">
+<meta property="og:url" content="https://apps.dean-lab.com/keymahub/companion/linux/ko/">
+<meta property="og:image" content="https://apps.dean-lab.com/keymahub/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+
+<header class="gutter"><div class="wrap top">
+  <a class="brand home" href="../../../ko/">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#E8C27A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h12"/></svg></span>
+    KeymaHub
+  </a>
+  <a class="lang" href="../" hreflang="en">English</a>
+</div></header>
+
+<div class="hero"><div class="gutter"><div class="wrap install-in">
+  <div class="copy">
+    <a class="back" href="../../../ko/#companion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>KeymaHub</a>
+    <div class="kicker"><p class="eyebrow">KeymaHub Companion</p><span class="pill">Beta</span></div>
+    <h1>Linux에 KeymaHub Companion 설치</h1>
+    <p class="sub">제어하는 컴퓨터에서 KeymaHub의 기능을 넓혀 주는 무료 앱입니다. 클립보드를 양방향으로 공유하고 텍스트를 정확하게 붙여넣습니다. Android 폰에 KeymaHub가 있어야 합니다.</p>
+    <ul class="facts"><li>버전 0.1.1</li><li>x86_64</li><li>무료</li></ul>
+  </div>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../../../images/flyout-ko-dark.png">
+      <img src="../../../images/flyout-ko-light.png" width="340" height="460" alt="사용 중, My Phone 연결됨, 응답 32ms, 배터리 87%를 보여 주는 KeymaHub Companion 창">
+    </picture>
+  </figure>
+</div></div></div>
+
+<main class="gutter"><div class="wrap install">
+
+  <section id="apt">
+    <div class="head"><h2>Ubuntu, Debian, Linux Mint, Pop!_OS</h2><span class="pill">권장</span></div>
+    <p class="lead">KeymaHub Companion APT 저장소를 한 번 추가하면, 이후 업데이트는 다른 시스템 업데이트와 함께 받습니다.</p>
+    <div class="panel">
+      <ol class="steps">
+          <li><p>서명 키 추가</p><div class="cmd"><pre>sudo curl -fsSLo /usr/share/keyrings/keymahub-companion-archive-keyring.gpg https://packages.dean-lab.com/keymahub-companion/keymahub-companion-archive-keyring.gpg</pre><button type="button" class="copy" aria-label="복사: 서명 키 추가"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>복사</span></button></div></li>
+          <li><p>저장소 추가</p><div class="cmd"><pre>printf 'Types: deb\nURIs: https://packages.dean-lab.com/keymahub-companion\nSuites: stable\nComponents: main\nArchitectures: amd64\nSigned-By: /usr/share/keyrings/keymahub-companion-archive-keyring.gpg\n' | sudo tee /etc/apt/sources.list.d/keymahub-companion.sources &gt; /dev/null</pre><button type="button" class="copy" aria-label="복사: 저장소 추가"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>복사</span></button></div></li>
+          <li><p>설치</p><div class="cmd"><pre>sudo apt update &amp;&amp; sudo apt install keymahub-companion</pre><button type="button" class="copy" aria-label="복사: 설치"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>복사</span></button></div></li>
+      </ol>
+      <div class="sep">
+        <p class="note">저장소 서명 키 <code class="inline">C6D6 F4C8 A37F D116 43B2 4C54 1773 32E9 266E FCEE</code></p>
+        <p class="note">Ubuntu 24.04, Debian 13, Linux Mint 22, Pop!_OS 24.04 이후 버전.</p>
+      </div>
+    </div>
+    <div class="alt">
+      <div><p><strong>파일로 설치하려면</strong></p><p>.deb 파일을 받아 열거나 <code class="inline">sudo apt install ./KeymaHub-Companion-&lt;버전&gt;-amd64.deb</code>로 설치하세요. 같은 저장소가 추가되어 업데이트는 apt로 받습니다.</p></div>
+      <a class="dl ghost" href="https://github.com/dean-laboratory/keymahub-companion-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>.deb 받기</a>
+    </div>
+  </section>
+
+  <section id="other">
+    <h2>다른 배포판</h2>
+    <p class="lead">Fedora, Arch 등 다른 배포판에서는 AppImage를 쓰세요. 설치 없이 실행됩니다.</p>
+    <div class="panel">
+      <div class="row"><h3>AppImage</h3><a class="dl" href="https://github.com/dean-laboratory/keymahub-companion-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>AppImage 받기</a></div>
+      <p class="note">파일에 실행 권한을 주고 실행하세요.</p>
+      <div class="cmd"><pre>chmod +x KeymaHub-Companion-0.1.1-x86_64.AppImage
+./KeymaHub-Companion-0.1.1-x86_64.AppImage</pre><button type="button" class="copy" aria-label="복사: AppImage"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>복사</span></button></div>
+      <p class="note">glibc 2.39 이후 버전이 필요합니다. Fedora 40, Debian 13 이후 버전이 해당합니다.</p>
+      <p class="note sep">테스트용 Flatpak 번들도 있습니다: <code class="inline">flatpak install --user KeymaHub-Companion-0.1.1-x86_64.flatpak</code></p>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>설치한 뒤</h2>
+    <ol class="after">
+      <li><h3>앱 열기</h3><p>앱 메뉴에서 KeymaHub Companion을 여세요. 창을 닫아도 시스템 트레이에서 계속 동작합니다.</p></li>
+      <li><h3>원격 조작 허용</h3><p>Ubuntu, Fedora 같은 GNOME에서는 이 컴퓨터를 처음 제어할 때 원격 데스크톱 창이 뜹니다. 원격 조작 허용을 켜고 공유를 누르세요.</p></li>
+      <li><h3>클립보드 공유 켜기</h3><p>폰의 KeymaHub에서 메뉴, 설정, 클립보드로 가서 클립보드 공유를 켜세요.</p></li>
+    </ol>
+    <p class="small">Android용 KeymaHub 1.2.0 이후 버전, BlueZ 서비스가 동작하는 이 컴퓨터의 Bluetooth LE, 폰과 이 컴퓨터의 페어링이 필요합니다.</p>
+  </section>
+
+  <section id="remove">
+    <h2>삭제</h2>
+    <p class="small">패키지를 지우면 저장소 설정도 함께 지워집니다. <code class="inline">sudo apt remove keymahub-companion</code></p>
+  </section>
+
+</div></main>
+
+<footer class="gutter"><div class="wrap foot">
+  <span>Dean Laboratory</span>
+  <span><a href="../../../../">apps.dean-lab.com</a>, <a href="../../../privacy/ko/">개인정보처리방침</a></span>
+</div></footer>
+
+<script>
+// 복사 버튼: 같은 줄의 명령을 클립보드에 넣는다. 안 되면 명령을 선택해 두어 직접 복사하게 한다.
+document.querySelectorAll('.cmd .copy').forEach(function (btn) {
+  var label = btn.querySelector('span');
+  var idle = label.textContent;
+  btn.addEventListener('click', function () {
+    var pre = btn.parentNode.querySelector('pre');
+    var done = function () { label.textContent = '복사됨'; setTimeout(function () { label.textContent = idle; }, 1500); };
+    var select = function () { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    if (navigator.clipboard) navigator.clipboard.writeText(pre.textContent).then(done, select); else select();
+  });
+});
+</script>
+</body>
+</html>

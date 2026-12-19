@@ -8,6 +8,9 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
 - `pagora/`: Pagora 소개 페이지 (영어, `ko/` 한국어). Google OAuth 동의 화면의 애플리케이션 홈페이지: 앱 기능, Google 사용자 데이터 사용(권한과 이유, Limited Use), 개인정보처리방침 링크
   - 랜딩 페이지 형태: 스타일은 `pagora/landing.css` (약관 페이지는 `pagora/style.css`), 화면 이미지는 `pagora/img/<en|ko>/` (Play 스토어 스크린샷 `pagora` 저장소 `androidApp/play/<버전>/graphics/` 에서 휴대폰 부분만 잘라 WebP 로. `widget.webp` 는 v1.2.0, 나머지는 v1.0.6, `og.jpg` 는 스토어 그래픽 이미지)
   - Google 사용자 데이터 사용 섹션과 개인정보처리방침 링크는 OAuth 심사 요건이라 빼지 않는다
+- `keymahub/companion/linux/`: KeymaHub Companion Linux 설치 안내 (영어, `ko/` 한국어). 랜딩 companion 섹션의 Linux 버튼이 여기로 온다. 스타일은 `keymahub/style.css`
+  - 명령과 서명 키는 `keymahub-companion-releases` 저장소 README의 Linux 안내와 같게 둔다. 둘 중 하나를 고치면 다른 쪽도 고친다
+  - 버전 표시와 AppImage, Flatpak 파일 이름에 버전이 들어 있어 Linux 릴리스마다 고친다. 다운로드 버튼은 최신 릴리스 페이지로 간다
 - `pagora/terms/`: Pagora 서비스 약관 (영어, `pagora/ko/terms/` 한국어). Google OAuth 동의 화면의 서비스 약관 링크
 - `.well-known/microsoft-identity-association.json`: Microsoft Entra 게시자 도메인 확인 파일. Pagora OneDrive 앱 등록(Application ID)의 게시자 도메인을 `apps.dean-lab.com` 으로 확인할 때 쓴다. `.nojekyll` 이 있어야 `.well-known` 폴더가 배포된다
 - `google87c06ba9f7072a46.html`: Google Search Console 소유권 확인 파일. 예전 주소(`dean-laboratory.github.io`)를 Search Console 에서 확인할 때 쓴 것. 새 도메인은 Search Console 의 도메인 속성(`dean-lab.com`, DNS TXT)으로 확인한다
