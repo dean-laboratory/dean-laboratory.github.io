@@ -26,6 +26,7 @@ img{ max-width:100%; }
 .gutter{ padding-left:max(24px,env(safe-area-inset-left,0px)); padding-right:max(24px,env(safe-area-inset-right,0px)); }
 .wrap{ max-width:1000px; margin:0 auto; }
 h1,h2,h3{ font-family:var(--display); letter-spacing:-.02em; text-wrap:balance; }
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{ word-break:keep-all; }
 a{ color:var(--accent); }
 
 /* top bar */
@@ -167,6 +168,51 @@ code.inline{ font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; col
 .install .small{ margin:0; font-size:14px; color:var(--muted); }
 .install #remove h2{ font-size:20px; }
 
+/* companion 소개 페이지(companion/): 다운로드, 기능 카드, 파일 복사 흐름, 시작하기, 필요한 것 */
+.cp-hero .platforms{ margin-top:6px; }
+.hero .cp-hero figure{ flex:1 1 280px; min-width:0; max-width:340px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+.hero .cp-hero figure img{ display:block; width:100%; max-width:280px; height:auto; margin:0 auto; border-radius:14px; box-shadow:0 0 0 1px var(--line), 0 18px 40px var(--shadow); }
+.cp-hero h1{ font-size:44px; line-height:1.08; }
+.cp-hero .d{ color:var(--muted); }
+.cp{ display:flex; flex-direction:column; gap:64px; padding-block:56px 72px; }
+.cp section{ padding:0; display:flex; flex-direction:column; gap:20px; }
+.cp h2{ font-size:26px; margin:0; }
+.cp .sec-head{ max-width:60ch; margin:0; }
+.cp .sec-head h2{ font-size:28px; }
+.cp .sec-head .eyebrow{ margin:0 0 6px; }
+.cp .small{ margin:0; font-size:14px; color:var(--muted); }
+.cp-feats{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+.cp-feats li{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:10px; min-width:0; }
+.cp-feats .ic{ width:40px; height:40px; border-radius:11px; background:var(--accent-soft); display:grid; place-items:center; }
+.cp-feats .ic svg{ width:22px; height:22px; stroke:var(--accent); }
+.cp-feats h3{ font-size:19px; margin:4px 0 0; }
+.cp-feats p{ margin:0; color:var(--muted); font-size:15px; }
+.cp-feats p.ver{ font-size:13px; color:var(--accent-ink); }
+.cp .cp-files{ background:var(--hero); border-radius:20px; padding:36px; }
+.flow{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.flow li{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:12px; min-width:0; }
+.flow .where{ font-size:13px; font-weight:600; color:var(--muted); }
+.flow .keys{ display:flex; flex-wrap:wrap; gap:6px; }
+.flow .key{ background:var(--bg); border-color:var(--line-strong); padding:6px 11px; border-radius:8px; }
+.flow p{ margin:0; font-size:15px; }
+.reqs{ margin:0; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+.reqs div{ display:flex; flex-wrap:wrap; gap:4px 24px; padding:16px 22px; }
+.reqs div + div{ border-top:1px solid var(--line); }
+.reqs dt{ flex:0 0 180px; font-weight:600; }
+.reqs dd{ flex:1 1 320px; min-width:0; margin:0; color:var(--muted); }
+.cp .cp-privacy{ flex-direction:row; flex-wrap:wrap; align-items:center; gap:16px 32px; border-top:1px solid var(--line); padding-top:32px; }
+.cp-privacy div{ flex:1 1 480px; min-width:0; }
+.cp-privacy h2{ font-size:20px; }
+.cp-privacy p{ margin:6px 0 0; color:var(--muted); font-size:15px; max-width:68ch; }
+
+/* 메인 companion 섹션: 소개 페이지로 가는 버튼과 지원 OS */
+.companion .more{ display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; margin-top:8px; }
+.companion .more .btn{ display:inline-flex; align-items:center; gap:10px; min-height:48px; }
+.companion .more .btn svg{ width:18px; height:18px; stroke:var(--btn-fg); }
+.os{ display:flex; flex-wrap:wrap; gap:6px; font-size:14px; }
+.os span{ background:var(--pill); border-radius:12px; padding:3px 10px; font-weight:500; }
+.os span.soon{ background:transparent; border:1px dashed var(--line-strong); color:var(--muted); padding:2px 10px; font-weight:400; }
+
 @media (max-width:760px){
   .install-in h1{ font-size:32px; }
   .hero-in{ grid-template-columns:1fr; gap:28px; padding-block:40px 48px; }
@@ -177,4 +223,8 @@ code.inline{ font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; col
   .companion{ padding:28px; gap:32px; }
   .platforms{ flex-direction:column; }
   .companion h2{ font-size:26px; }
+  .cp-hero h1{ font-size:32px; }
+  .cp-feats, .flow{ grid-template-columns:1fr; }
+  .cp .cp-files{ padding:28px; }
+  .cp-hero .platforms{ flex-direction:column; }
 }
