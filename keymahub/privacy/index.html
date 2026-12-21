@@ -14,12 +14,12 @@
 <main>
 <nav>English | <a href="ko/" hreflang="ko">한국어</a></nav>
 <h1>KeymaHub Privacy Policy</h1>
-<p class="meta">Effective date: December 16, 2026</p>
+<p class="meta">Effective date: December 21, 2026</p>
 
-<p>This Privacy Policy describes how the KeymaHub application for Android (the "Application") and the KeymaHub Companion program for Windows (the "Companion"), developed by dean (the "Developer"), handle information in connection with their use.</p>
+<p>This Privacy Policy describes how the KeymaHub application for Android (the "Application") and the KeymaHub Companion program for Windows and Linux (the "Companion"), developed by dean (the "Developer"), handle information in connection with their use.</p>
 
 <h2>1. Information Collected</h2>
-<p>The Developer does not collect, receive, or have access to any personal information of users. The Application and the Companion operate no servers and require no account. The Application does not request the Android permission to access the internet, and the Companion has no function that connects to the internet. Accordingly, neither the Application nor the Companion is able to transmit any information to the Developer or to any other party over the internet. The Application and the Companion contain no advertising, analytics, or crash reporting components.</p>
+<p>The Developer does not collect, receive, or have access to any personal information of users. The Application and the Companion operate no servers and require no account. For the file sharing described in Section 4, the Application and the Companion connect directly only to the user's own devices on the same network, and they do not connect to any server on the internet. Accordingly, neither the Application nor the Companion transmits any information to the Developer or to any other party. The Application and the Companion contain no advertising, analytics, or crash reporting components.</p>
 
 <h2>2. Use of the Accessibility Service</h2>
 <p>The Application uses the Android Accessibility Service API. The service is enabled by the user after the purpose of its use has been presented within the Application. The service is used solely for the following purposes:</p>
@@ -39,36 +39,47 @@
 </ol>
 <p>Clipboard content is not stored, is passed over Bluetooth only between devices the user has paired, and is not transmitted to the internet or to the Developer.</p>
 
-<h2>4. Application Permissions and Their Purposes</h2>
+<h2>4. File Sharing</h2>
+<p>Only while clipboard sharing is turned on in the Application's settings, the Application and the Companion pass files copied by the user to the user's other devices as follows:</p>
+<ol>
+<li>When the user copies files while controlling a computer running the Companion, the Companion sends to the Application over Bluetooth the names and number of the files and folders, the name of that computer, the local network addresses used to reach that computer on the same network, and an encryption key used only for that transfer.</li>
+<li>When the user switches control to another computer running the Companion, the Application passes the information described in item 1 to the Companion on that computer. Files are transferred only if the user pastes them or chooses to receive them on that computer.</li>
+<li>When the user switches control to the device on which the Application is installed, the Application shows a notification asking whether to receive the files. Only if the user chooses to receive them does the Application receive the files and save them in the Download/KeymaHub folder on the user's device.</li>
+</ol>
+<p>Files are transferred directly, over an encrypted connection, only between the user's devices on the same network, and do not pass through any server or the Developer. The Application and the Companion do not store the information described in item 1 and discard it when the user copies something else. The Companion sending the files accepts connections only from private addresses on the same network and does not send files to any device that does not hold the encryption key.</p>
+
+<h2>5. Application Permissions and Their Purposes</h2>
 <ol>
 <li>Nearby devices (Bluetooth connect and advertise): to allow a computer or tablet to discover the device as a Bluetooth keyboard and mouse, and to pair and connect with it.</li>
-<li>Notifications: to display an ongoing notification while hosting is active, together with the connection status.</li>
+<li>Notifications: to display an ongoing notification while hosting is active, together with the connection status, and notifications for receiving files.</li>
+<li>Internet access and network state: to receive files from a computer on the same network as described in Section 4. The Application does not use this permission to connect to any server on the internet.</li>
 <li>Exemption from battery optimization (optional): to maintain connections while the screen is turned off.</li>
 </ol>
 
-<h2>5. Use of the Companion</h2>
+<h2>6. Use of the Companion</h2>
 <p>The Companion is an optional program that the user installs on a computer. It connects to the Application over Bluetooth and operates solely for the following purposes:</p>
 <ol>
 <li>To enter text sent by the Application on that computer as keyboard input.</li>
 <li>To exchange clipboard text as described in Section 3.</li>
+<li>To send files copied by the user to, or receive them from, the user's other devices as described in Section 4.</li>
 <li>To display the connection status, connection latency, and battery level of the device on which the Application is installed.</li>
 </ol>
-<p>The Companion does not store this information and does not transmit it to anyone other than the device on which the Application is installed.</p>
+<p>The Companion does not store this information and does not transmit it to anyone other than the device on which the Application is installed and the user's devices with which it exchanges files under Section 4.</p>
 
-<h2>6. Information Stored on the Device and Its Deletion</h2>
-<p>For its operation, the Application retains the names and Bluetooth addresses of paired devices, the names assigned to them by the user, profiles, hotkeys, and settings, solely in the Application's private storage on the user's device. Application backup is disabled, and this information is therefore not copied to any cloud backup. Diagnostic records are kept in memory only and are erased when the Application stops. The user may delete all such information at any time by clearing the Application's storage or by uninstalling the Application.</p>
-<p>The Companion retains display settings such as its window position, together with the settings chosen by the user, solely in the user account folder on that computer. If the user turns on starting at sign-in, the Companion is registered as a Windows startup program. The user may delete this information by uninstalling the Companion.</p>
+<h2>7. Information Stored on the Device and Its Deletion</h2>
+<p>For its operation, the Application retains the names and Bluetooth addresses of paired devices, the names assigned to them by the user, profiles, hotkeys, and settings, solely in the Application's private storage on the user's device. Application backup is disabled, and this information is therefore not copied to any cloud backup. Diagnostic records are kept in memory only and are erased when the Application stops. The user may delete all such information at any time by clearing the Application's storage or by uninstalling the Application. Files received under Section 4 are the user's own files, remain in the Download/KeymaHub folder, and may be deleted by the user.</p>
+<p>The Companion retains display settings such as its window position, together with the settings chosen by the user, solely in the user account folder on that computer. If the user turns on starting at sign-in, the Companion is registered as a startup program of the operating system. The Companion for Linux keeps files received under Section 4 temporarily in a cache folder on that computer so that the user can paste them, and deletes them when the user copies something else or when the Companion restarts. The user may delete this information by uninstalling the Companion.</p>
 
-<h2>7. Disclosure to Third Parties</h2>
-<p>The Developer does not provide, sell, or transfer any information to third parties. Input and clipboard content are delivered only to the Bluetooth devices that the user has paired and selected.</p>
+<h2>8. Disclosure to Third Parties</h2>
+<p>The Developer does not provide, sell, or transfer any information to third parties. Input and clipboard content are delivered only to the Bluetooth devices that the user has paired and selected, and files only to the user's devices on the same network as described in Section 4.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>The Application and the Companion are not directed at children and do not collect information from any person, including children.</p>
 
-<h2>9. Changes to This Policy</h2>
+<h2>10. Changes to This Policy</h2>
 <p>Any amendment to this Privacy Policy will be published on this page together with its effective date.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>Inquiries concerning this Privacy Policy may be directed to <a href="mailto:dean@dean-lab.com">dean@dean-lab.com</a>.</p>
 </main>
 </body>
