@@ -181,13 +181,13 @@ code.inline{ font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; col
 .cp .sec-head h2{ font-size:28px; }
 .cp .sec-head .eyebrow{ margin:0 0 6px; }
 .cp .small{ margin:0; font-size:14px; color:var(--muted); }
-.cp-feats{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+.cp-feats{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .cp-feats li{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:10px; min-width:0; }
 .cp-feats .ic{ width:40px; height:40px; border-radius:11px; background:var(--accent-soft); display:grid; place-items:center; }
 .cp-feats .ic svg{ width:22px; height:22px; stroke:var(--accent); }
 .cp-feats h3{ font-size:19px; margin:4px 0 0; }
 .cp-feats p{ margin:0; color:var(--muted); font-size:15px; }
-.cp-feats p.ver{ font-size:13px; color:var(--accent-ink); }
+.cp-feats p.ver{ margin-top:auto; font-size:13px; color:var(--accent-ink); }
 .cp .cp-files{ background:var(--hero); border-radius:20px; padding:36px; }
 .flows{ display:flex; flex-direction:column; gap:22px; }
 .flow-set{ display:flex; flex-direction:column; gap:10px; }
