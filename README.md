@@ -21,6 +21,7 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
   - Pagora: 영어 기준 (`ko/`, `fr/`). 고칠 때 세 언어를 함께 고친다
   - KeymaHub: 영어 (`ko/`)
   - Chatterbug: 한국어 기준 (`en/`, `ja/`). 시행일 7일 전에 공개한다
+  - Chatterbug 파비콘은 앱 아이콘 `chatterbug/icon.png` (120px)
 - `pagora/models.json`: Pagora 기기 안 AI 모델 목록. 앱이 하루 한 번 받는다
   - `id` 는 모델이 바뀔 때마다 바꾼다 (예전 `id` 로 분류한 책은 다시 분류한다). `url` 은 https, `sha256` 은 파일의 소문자 hex
   - `minAppVersion` 은 앱 versionCode, `priority` 는 여러 모델 중 고를 때 쓴다
