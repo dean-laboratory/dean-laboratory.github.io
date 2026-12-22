@@ -189,6 +189,9 @@ code.inline{ font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; col
 .cp-feats p{ margin:0; color:var(--muted); font-size:15px; }
 .cp-feats p.ver{ font-size:13px; color:var(--accent-ink); }
 .cp .cp-files{ background:var(--hero); border-radius:20px; padding:36px; }
+.flows{ display:flex; flex-direction:column; gap:22px; }
+.flow-set{ display:flex; flex-direction:column; gap:10px; }
+.flow-set h3{ font-size:16px; margin:0; }
 .flow{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
 .flow li{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:12px; min-width:0; }
 .flow .where{ font-size:13px; font-weight:600; color:var(--muted); }

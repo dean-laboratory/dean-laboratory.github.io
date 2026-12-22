@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>KeymaHub Companion</title>
-<meta name="description" content="A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and copy files between PCs.">
+<meta name="description" content="A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and move files between your phone and PCs.">
 <link rel="canonical" href="https://apps.dean-lab.com/keymahub/companion/">
 <link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/keymahub/companion/">
 <link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/keymahub/companion/ko/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KeymaHub">
 <meta property="og:title" content="KeymaHub Companion">
-<meta property="og:description" content="A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and copy files between PCs.">
+<meta property="og:description" content="A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and move files between your phone and PCs.">
 <meta property="og:url" content="https://apps.dean-lab.com/keymahub/companion/">
 <meta property="og:image" content="https://apps.dean-lab.com/keymahub/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +29,7 @@
   "applicationCategory": "UtilitiesApplication",
   "url": "https://apps.dean-lab.com/keymahub/companion/",
   "offers": { "@type": "Offer", "price": "0" },
-  "description": "A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and copy files between PCs.",
+  "description": "A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and move files between your phone and PCs.",
   "author": { "@type": "Organization", "name": "Dean Laboratory" }
 }
 </script>
@@ -72,20 +72,41 @@
     <div class="sec-head"><h2>What Companion adds</h2><p>Install it on each computer you control. Everything below works between your own devices, without a server.</p></div>
     <ul class="cp-feats">
     <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3"/></svg></span><h3>Clipboard both ways</h3><p>Copy on the computer and it lands on your phone. Switch to the computer and your phone’s clipboard is ready to paste.</p><p class="ver">KeymaHub 1.2.0 or later</p></li>
-    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M9 13h6M13 11l2 2-2 2"/></svg></span><h3>Files between PCs</h3><p>Copy files on one PC, switch to another and paste. Folders keep their structure.</p><p class="ver">KeymaHub 1.3.0 or later</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M9 13h6M13 11l2 2-2 2"/></svg></span><h3>Files both ways</h3><p>Copy and paste files between PCs, or between a PC and your phone. Between PCs, folders keep their structure.</p><p class="ver">KeymaHub 1.3.0 or later between PCs, 1.3.2 or later with your phone</p></li>
     <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 14l3 3-3 3"/></svg></span><h3>Paste any language</h3><p>Korean, Japanese, emoji and more arrive as written, whatever the keyboard layout.</p></li>
     <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><circle cx="17" cy="13" r="1.5"/></svg></span><h3>Connection at a glance</h3><p>See the connected phone, response time and battery right from the tray icon.</p></li>
     </ul>
   </section>
 
   <section id="files" class="cp-files">
-    <div class="sec-head"><p class="eyebrow">File sharing</p><h2>Copy files on one PC, paste them on another</h2><p>Files go straight from PC to PC over your network, not through your phone.</p></div>
-    <ol class="flow">
-      <li><span class="where">On PC A</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">C</kbd></span><p>Copy files or a folder in the file manager.</p></li>
-      <li><span class="where">On your keyboard</span><span class="keys"><kbd class="key">Switch hotkey</kbd></span><p>Switch control to PC B.</p></li>
-      <li><span class="where">On PC B</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">V</kbd></span><p>Paste in File Explorer. On Linux, tap Receive in the notification, then paste.</p></li>
-    </ol>
-    <p class="small">Both PCs need Companion and must be on the same network. On Windows, allow Companion through the firewall on a private network.</p>
+    <div class="sec-head"><p class="eyebrow">File sharing</p><h2>Move files between your phone and PCs</h2><p>Files go straight between your devices on the same network, never through a server. Between PCs, they don&rsquo;t pass through your phone either.</p></div>
+    <div class="flows">
+    <div class="flow-set">
+      <h3>PC to PC</h3>
+      <ol class="flow">
+        <li><span class="where">On PC A</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">C</kbd></span><p>Copy files or a folder in the file manager.</p></li>
+        <li><span class="where">On your keyboard</span><span class="keys"><kbd class="key">Switch hotkey</kbd></span><p>Switch control to PC B.</p></li>
+        <li><span class="where">On PC B</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">V</kbd></span><p>Paste in File Explorer. On Linux, tap Receive in the notification, then paste.</p></li>
+      </ol>
+    </div>
+    <div class="flow-set">
+      <h3>PC to phone</h3>
+      <ol class="flow">
+        <li><span class="where">On the PC</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">C</kbd></span><p>Copy files in the file manager.</p></li>
+        <li><span class="where">On your keyboard</span><span class="keys"><kbd class="key">Switch hotkey</kbd></span><p>Switch control to your phone.</p></li>
+        <li><span class="where">On the phone</span><span class="keys"><kbd class="key">Receive</kbd></span><p>Tap Receive in the notification or the app. Files are saved to Download/KeymaHub.</p></li>
+      </ol>
+    </div>
+    <div class="flow-set">
+      <h3>Phone to PC</h3>
+      <ol class="flow">
+        <li><span class="where">On the phone</span><span class="keys"><kbd class="key">Share</kbd><kbd class="key">Copy with KeymaHub</kbd></span><p>In Gallery or Files, tap Share and pick Copy with KeymaHub.</p></li>
+        <li><span class="where">On your keyboard</span><span class="keys"><kbd class="key">Switch hotkey</kbd></span><p>Switch control to the PC.</p></li>
+        <li><span class="where">On the PC</span><span class="keys"><kbd class="key">Ctrl</kbd><kbd class="key">V</kbd></span><p>Paste in File Explorer. On Linux, tap Receive in the notification, then paste.</p></li>
+      </ol>
+    </div>
+    </div>
+    <p class="small">Each PC needs Companion, and your devices must be on the same network. Keep your phone on Wi-Fi and hosting on while files are sent. On Windows, allow Companion through the firewall on a private network.</p>
   </section>
 
   <section id="start">
@@ -102,7 +123,7 @@
     <dl class="reqs">
       <div><dt>Computer</dt><dd>Windows 10 or 11, or Linux such as Ubuntu 24.04 and later. Bluetooth LE.</dd></div>
       <div><dt>Phone</dt><dd>KeymaHub 1.2.0 or later, paired with the computer.</dd></div>
-      <div><dt>File sharing</dt><dd>KeymaHub 1.3.0 or later. Companion on both PCs, on the same network.</dd></div>
+      <div><dt>File sharing</dt><dd>Between PCs: KeymaHub 1.3.0 or later, Companion on both PCs, on the same network. With your phone: KeymaHub 1.3.2 or later, Android 10 or later, phone on the same Wi-Fi as the PC.</dd></div>
       <div><dt>macOS</dt><dd>Coming soon. KeymaHub already works on a Mac as a keyboard and mouse.</dd></div>
     </dl>
   </section>
