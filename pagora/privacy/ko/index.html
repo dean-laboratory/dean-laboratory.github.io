@@ -51,10 +51,10 @@
 <p>이용자가 고르면 앱은 기기 안 언어 모델과 이용 가능한 모델 목록을 내려받습니다. 이 내려받기에는 이용자에 관한 정보가 포함되지 않습니다.</p>
 
 <h2>제5조 (외부 AI, 이용자가 고른 경우에만)</h2>
-<p>이용자는 앱의 AI 분류 화면에서 본인의 API 키로 외부 AI 모델을 추가하고 분류 모델로 고를 수 있습니다: Claude(Anthropic), ChatGPT(OpenAI), Gemini(Google), Grok(xAI), EXAONE(LG AI Research). 이 기능은 기본으로 사용되지 않습니다.</p>
+<p>이용자는 앱의 AI 분류 화면에서 본인의 API 키로 외부 AI 모델을 추가하고 분류 모델로 고를 수 있습니다: Claude(Anthropic), ChatGPT(OpenAI), Gemini(Google), Grok(xAI). 이 기능은 기본으로 사용되지 않습니다.</p>
 <ol>
 <li>전송하는 정보: 분류할 책의 제목, 이미지 ZIP 파일인지 여부, 그 책 앞부분 글자의 일부(책마다 최대 80자), 예시로 쓰는 이용자가 직접 분류한 책 일부의 제목과 분류, 요청에 필요한 분류 목록. 동기화를 켠 경우 이용자의 다른 기기에서 받은 분류와 앞부분 글자가 포함될 수 있습니다. 계정 정보, 책 파일 자체, 메모, 독서 기록은 전송하지 않습니다.</li>
-<li>받는 곳: 이용자가 고른 회사의 API. 기기가 개발자를 거치지 않고 그 회사로 직접 요청합니다. 전송한 정보는 이용자가 그 회사와 동의한 API 약관과 그 회사의 개인정보처리방침(<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://x.ai/legal/privacy-policy">xAI</a>, <a href="https://www.lgresearch.ai/">LG AI Research</a>)에 따라 처리됩니다. 일부 무료 등급에서는 그 회사가 전송된 내용을 서비스 개선에 이용하고 사람이 검토할 수 있으며(예: 일부 지역의 Gemini API 무료 등급), 앱은 Gemini를 고를 때 무료 등급에 대해 알립니다.</li>
+<li>받는 곳: 이용자가 고른 회사의 API. 기기가 개발자를 거치지 않고 그 회사로 직접 요청합니다. 전송한 정보는 이용자가 그 회사와 동의한 API 약관과 그 회사의 개인정보처리방침(<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://x.ai/legal/privacy-policy">xAI</a>)에 따라 처리됩니다. 일부 무료 등급에서는 그 회사가 전송된 내용을 서비스 개선에 이용하고 사람이 검토할 수 있으며(예: 일부 지역의 Gemini API 무료 등급), 앱은 Gemini를 고를 때 무료 등급에 대해 알립니다.</li>
 <li>목적: 책의 분야를 정하기 위해. 답(분류)은 기기에 저장되며, 동기화를 켠 경우 제3조의 동기화 파일에도 저장됩니다.</li>
 <li>API 키: 기기에서 Android Keystore 키로 암호화하여 앱 전용 저장 공간에만 보관합니다. 요청을 인증하기 위해 키를 발급한 회사에만 보내며 개발자에게 전송되지 않습니다. 사용 요금이 있으면 그 API 키의 계정에 청구됩니다.</li>
 <li>중지: 이용자는 언제든 분류 모델을 기기 안 모델로 되돌리거나 외부 AI 모델을 삭제할 수 있으며, 그 뒤로는 정보를 더 보내지 않습니다. 한 회사의 외부 AI 모델을 모두 삭제하면 그 회사의 API 키도 삭제됩니다.</li>
