@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Dean Laboratory</title>
+    <link>https://apps.dean-lab.com/</link>
+    <description>Dean Laboratory 앱 소개, 개인정보처리방침, 서비스 약관</description>
+    <item>
+      <title>KeymaHub: Share One Keyboard and Mouse</title>
+      <link>https://apps.dean-lab.com/keymahub/</link>
+      <description>Share one keyboard and mouse with your PC, Mac, iPad and tablet over Bluetooth, and switch between them with a hotkey. No app to install on the other devices.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/</guid>
+    </item>
+    <item>
+      <title>KeymaHub: 키보드 마우스 공유</title>
+      <link>https://apps.dean-lab.com/keymahub/ko/</link>
+      <description>키보드, 마우스 하나로 PC, Mac, 태블릿, 아이패드를 블루투스로 오가며 제어하세요. 다른 기기엔 설치가 필요 없습니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/ko/</guid>
+    </item>
+    <item>
+      <title>KeymaHub Companion</title>
+      <link>https://apps.dean-lab.com/keymahub/companion/</link>
+      <description>A free desktop app for Windows and Linux that makes KeymaHub even easier to use: share the clipboard with your phone and copy files between your phone and PCs.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/companion/</guid>
+    </item>
+    <item>
+      <title>KeymaHub Companion</title>
+      <link>https://apps.dean-lab.com/keymahub/companion/ko/</link>
+      <description>KeymaHub를 한층 더 편하게 만드는 Windows, Linux용 무료 앱입니다. 폰과 클립보드를 공유하고 폰, PC끼리 파일을 주고받으세요.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/companion/ko/</guid>
+    </item>
+    <item>
+      <title>KeymaHub Companion for Linux</title>
+      <link>https://apps.dean-lab.com/keymahub/companion/linux/</link>
+      <description>Install KeymaHub Companion on Ubuntu, Debian, Linux Mint, Pop!_OS and other Linux distributions to share the clipboard with your KeymaHub phone and paste text exactly.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/companion/linux/</guid>
+    </item>
+    <item>
+      <title>Linux용 KeymaHub Companion</title>
+      <link>https://apps.dean-lab.com/keymahub/companion/linux/ko/</link>
+      <description>Ubuntu, Debian, Linux Mint, Pop!_OS 등 Linux에 KeymaHub Companion을 설치해 KeymaHub 폰과 클립보드를 공유하고 텍스트를 정확하게 붙여넣으세요.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/companion/linux/ko/</guid>
+    </item>
+    <item>
+      <title>KeymaHub Privacy Policy</title>
+      <link>https://apps.dean-lab.com/keymahub/privacy/</link>
+      <description>How KeymaHub and KeymaHub Companion handle information, including the Accessibility Service, clipboard sharing and file sharing.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/privacy/</guid>
+    </item>
+    <item>
+      <title>KeymaHub 개인정보처리방침</title>
+      <link>https://apps.dean-lab.com/keymahub/privacy/ko/</link>
+      <description>KeymaHub와 KeymaHub Companion이 접근성 서비스, 클립보드 공유, 파일 공유에서 정보를 처리하는 방식을 안내합니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/keymahub/privacy/ko/</guid>
+    </item>
+    <item>
+      <title>Pagora: Cloud Library &amp; Reader</title>
+      <link>https://apps.dean-lab.com/pagora/</link>
+      <description>Pagora brings the PDF, comic and EPUB books in your cloud drives, NAS and device into one automatically sorted library.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/</guid>
+    </item>
+    <item>
+      <title>Pagora: 클라우드 책 서재와 리더</title>
+      <link>https://apps.dean-lab.com/pagora/ko/</link>
+      <description>클라우드, NAS, 기기 폴더의 PDF, 만화, EPUB 책을 자동으로 분류해 한 서재로 모아 읽는 앱</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/ko/</guid>
+    </item>
+    <item>
+      <title>Pagora Privacy Policy</title>
+      <link>https://apps.dean-lab.com/pagora/privacy/</link>
+      <description>How Pagora handles book data, sync across devices, ads, purchases and classification reports.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/privacy/</guid>
+    </item>
+    <item>
+      <title>Pagora 개인정보처리방침</title>
+      <link>https://apps.dean-lab.com/pagora/privacy/ko/</link>
+      <description>Pagora가 책 정보, 기기 간 동기화, 광고, 구매, 분류 결과 개선 요청에서 정보를 처리하는 방식을 안내합니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/privacy/ko/</guid>
+    </item>
+    <item>
+      <title>Politique de confidentialité de Pagora</title>
+      <link>https://apps.dean-lab.com/pagora/privacy/fr/</link>
+      <description>Comment Pagora traite les données des livres, la synchronisation entre appareils, la publicité, les achats et les rapports de classement.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/privacy/fr/</guid>
+    </item>
+    <item>
+      <title>Pagora Terms of Service</title>
+      <link>https://apps.dean-lab.com/pagora/terms/</link>
+      <description>Terms for using Pagora, including Pagora Pro, ads, automatic sorting and third-party storage services.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/terms/</guid>
+    </item>
+    <item>
+      <title>Pagora 서비스 약관</title>
+      <link>https://apps.dean-lab.com/pagora/ko/terms/</link>
+      <description>Pagora Pro, 광고, 자동 분류, 외부 저장소 이용을 포함한 Pagora 이용 약관입니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/pagora/ko/terms/</guid>
+    </item>
+    <item>
+      <title>Chatterbug 개인정보처리방침</title>
+      <link>https://apps.dean-lab.com/chatterbug/privacy/</link>
+      <description>Chatterbug가 학습 기록을 기기와 Google Drive에 저장하는 방식과 아이의 개인정보 보호를 안내합니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/chatterbug/privacy/</guid>
+    </item>
+    <item>
+      <title>Chatterbug Privacy Policy</title>
+      <link>https://apps.dean-lab.com/chatterbug/privacy/en/</link>
+      <description>How Chatterbug stores learning records on the device and in Google Drive, and how it protects children's privacy.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/chatterbug/privacy/en/</guid>
+    </item>
+    <item>
+      <title>Chatterbug プライバシーポリシー</title>
+      <link>https://apps.dean-lab.com/chatterbug/privacy/ja/</link>
+      <description>Chatterbug が学習記録を端末と Google ドライブに保存する方法と、お子さまのプライバシーの保護について説明します。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://apps.dean-lab.com/chatterbug/privacy/ja/</guid>
+    </item>
+  </channel>
+</rss>

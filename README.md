@@ -4,6 +4,7 @@ Dean Laboratory 의 조직 사이트 (GitHub Pages: https://apps.dean-lab.com/, 
 
 - `CNAME`: 사용자 도메인 `apps.dean-lab.com` (저장소 Settings → Pages 의 Custom domain 이 만든 파일). DNS 는 Wix 의 CNAME `apps` → `dean-laboratory.github.io`
 - `app-ads.txt`: AdMob 앱 광고 판매자 확인 파일. 광고 크롤러가 Play 스토어의 개발자 웹사이트 도메인 맨 위에서 찾으므로 이 저장소(도메인 루트)에 둔다
+- `rss.xml`: 네이버 서치어드바이저에 제출하는 RSS 피드. `sitemap.xml` 의 페이지를 루트만 빼고 같은 순서로 담는다
 - `index.html`: 앱 목록과 개인정보처리방침 링크. `<head>` 의 `naver-site-verification` 메타 태그는 네이버 서치어드바이저 소유권 확인용이라 빼지 않는다
 - `favicon.ico`, `icon.png`, `apple-touch-icon.png`: 사이트 아이콘 (진저브레드 쿠키). `favicon.ico` 는 16/32/48px, `icon.png` 는 192px 투명 배경, `apple-touch-icon.png` 는 180px 흰 배경. 앱 아이콘을 따로 지정하지 않은 페이지는 브라우저가 `/favicon.ico` 를 쓴다
 - `pagora/`: Pagora 소개 페이지 (영어, `ko/` 한국어). Google OAuth 동의 화면의 애플리케이션 홈페이지: 앱 기능, Google 사용자 데이터 사용(권한과 이유, Limited Use), 개인정보처리방침 링크
