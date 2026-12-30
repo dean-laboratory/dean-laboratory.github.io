@@ -1,12 +1,15 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="naver-site-verification" content="8bdbf8a20ff904751debb693917ec5654950b515">
 <title>Dean Laboratory</title>
-<meta name="description" content="Dean Laboratory는 매일 반복되는 일을 더 쉽고 빠르게 끝낼 수 있도록 돕는 앱을 만듭니다. 책 서재와 리더 Pagora, 키보드 마우스 공유 KeymaHub, 부모와 아이의 영어 회화 Chatterbug.">
+<meta name="description" content="Dean Laboratory builds apps that help you get everyday tasks done faster and with less effort: Pagora, a cloud library and reader; KeymaHub, one keyboard and mouse for every device; and Chatterbug, English conversation for parents and kids.">
 <link rel="canonical" href="https://apps.dean-lab.com/">
+<link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/">
+<link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/icon.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,10 +17,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dean Laboratory">
 <meta property="og:title" content="Dean Laboratory">
-<meta property="og:description" content="일상의 번거로움을 덜어 주는 앱을 만듭니다.">
+<meta property="og:description" content="Apps that take the hassle out of everyday life.">
 <meta property="og:url" content="https://apps.dean-lab.com/">
 <meta property="og:image" content="https://apps.dean-lab.com/icon.png">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
@@ -35,6 +39,11 @@
   .brand img { width: 36px; height: 36px; }
   .top nav { display: flex; flex-wrap: wrap; gap: 4px; }
   .top nav a { padding: 10px 14px; color: var(--ink); text-decoration: none; font-weight: 500; }
+  .top-right { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+  .top .lang-nav { display: flex; align-items: center; gap: 0; margin-left: 8px; padding-left: 12px; border-left: 1px solid #CFC7B8; font-size: 14px; }
+  .top .lang-nav a, .top .lang-nav span { padding: 10px 8px; }
+  .top .lang-nav a { color: var(--muted); font-weight: 400; }
+  .top .lang-nav span { font-weight: 700; }
 
   .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--accent); color: #FFFFFF; text-decoration: none; font-weight: 700; }
   .button:hover { color: #FFFFFF; background: #6B5122; }
@@ -93,39 +102,49 @@
     .hero-mark div { width: 200px; height: 200px; }
     .hero-mark img { width: 140px; height: 140px; }
     h2 { font-size: 26px; }
+    .top { row-gap: 4px; }
+    .top-right { display: contents; }
+    .top .lang-nav { order: 1; margin-left: 0; padding-left: 0; border-left: 0; }
+    .top nav:not(.lang-nav) { order: 2; flex-basis: 100%; margin-left: -14px; }
   }
 </style>
 </head>
 <body>
 <header class="wrap top">
   <a class="brand" href="./"><img src="icon.png" alt="">Dean Laboratory</a>
-  <nav aria-label="섹션">
-    <a href="#apps">앱</a>
-    <a href="#principles">만드는 방식</a>
-    <a href="#contact">문의</a>
-  </nav>
+  <div class="top-right">
+    <nav aria-label="Sections">
+      <a href="#apps">Apps</a>
+      <a href="#principles">How we build</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="lang-nav" aria-label="Language">
+      <a href="ko/" hreflang="ko" lang="ko">한국어</a>
+      <span aria-current="true">English</span>
+    </nav>
+  </div>
 </header>
 
 <main>
 <section class="wrap hero">
   <div class="hero-text">
     <p class="eyebrow">DEAN LABORATORY</p>
-    <h1>일상의 번거로움을 덜어 주는 <br>앱을 만듭니다.</h1>
-    <p class="lead">Dean Laboratory는 매일 반복되는 일을 더 쉽고 빠르게 끝낼 수 있도록 돕는 서비스를 만듭니다. 흩어진 책을 한 서재로 모으고, 책상 위 여러 기기를 키보드 하나로 오가고, 아이와 함께 영어를 연습하는 일처럼 생활 가까이에 있는 문제에서 출발합니다.</p>
+    <h1>Apps that take the hassle <br>out of everyday life.</h1>
+    <p class="lead">Dean Laboratory builds services that help you get everyday tasks done faster and with less effort. Each app starts from a problem close to home: gathering scattered books into one library, moving between the devices on your desk with one keyboard, practicing English together with your child.</p>
     <div class="actions">
-      <a class="button" href="#apps">앱 둘러보기</a>
-      <a class="button ghost" href="mailto:dean@dean-lab.com">문의하기</a>
+      <a class="button" href="#apps">See the apps</a>
+      <a class="button ghost" href="mailto:dean@dean-lab.com">Contact</a>
     </div>
   </div>
   <div class="hero-mark">
-    <div><img src="icon.png" width="200" height="200" alt="Dean Laboratory 진저브레드 쿠키 로고"></div>
+    <div><img src="icon.png" width="200" height="200" alt="Dean Laboratory gingerbread cookie logo"></div>
   </div>
 </section>
 
 <section id="apps" class="wrap apps">
   <div class="section-head">
-    <h2>출시한 앱</h2>
-    <p>생활 속 불편을 하나씩 풀기 위해 만든 앱입니다.</p>
+    <h2>Our apps</h2>
+    <p>Each one fixes an everyday annoyance.</p>
   </div>
   <div class="cards">
     <article class="card">
@@ -133,16 +152,16 @@
         <img src="pagora/icon.png" width="60" height="60" alt="">
         <div>
           <h3>Pagora</h3>
-          <p>클라우드 책 서재와 리더</p>
+          <p>Cloud library and reader</p>
         </div>
       </div>
-      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li></ul>
-      <p class="card-body">OneDrive, Dropbox, NAS, 기기 폴더에 흩어진 PDF, 만화, EPUB을 한 서재로 모아 자동으로 분류하고, 책마다 읽던 쪽부터 열어 줍니다.</p>
+      <ul class="chips" aria-label="Platforms"><li>Android</li></ul>
+      <p class="card-body">Brings the PDFs, comics and EPUBs in OneDrive, Dropbox, your NAS and your device into one library, sorts them for you, and opens each book at the page you left.</p>
       <div class="links">
-        <a class="primary" href="pagora/ko/">소개 페이지</a>
+        <a class="primary" href="pagora/">Learn more</a>
         <a href="https://play.google.com/store/apps/details?id=app.pagora.android">Google Play</a>
-        <a href="pagora/privacy/ko/">개인정보처리방침</a>
-        <a href="pagora/ko/terms/">서비스 약관</a>
+        <a href="pagora/privacy/">Privacy Policy</a>
+        <a href="pagora/terms/">Terms of Service</a>
       </div>
     </article>
 
@@ -151,16 +170,16 @@
         <img class="bordered" src="keymahub/icon.png" width="60" height="60" alt="">
         <div>
           <h3>KeymaHub</h3>
-          <p>키보드 마우스 공유</p>
+          <p>One keyboard and mouse for every device</p>
         </div>
       </div>
-      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li><li>Windows</li><li>Linux</li></ul>
-      <p class="card-body">키보드, 마우스 하나로 PC, Mac, 태블릿, 아이패드를 블루투스로 오가며 제어합니다. Windows, Linux용 Companion을 설치하면 폰과 클립보드를 공유하고 파일도 주고받습니다.</p>
+      <ul class="chips" aria-label="Platforms"><li>Android</li><li>Windows</li><li>Linux</li></ul>
+      <p class="card-body">Control your PC, Mac, tablet and iPad over Bluetooth with one keyboard and mouse. Install the Companion on Windows or Linux to share the clipboard with your phone and send files back and forth.</p>
       <div class="links">
-        <a class="primary" href="keymahub/ko/">소개 페이지</a>
+        <a class="primary" href="keymahub/">Learn more</a>
         <a href="https://play.google.com/store/apps/details?id=app.keymahub">Google Play</a>
-        <a href="keymahub/companion/ko/">Companion</a>
-        <a href="keymahub/privacy/ko/">개인정보처리방침</a>
+        <a href="keymahub/companion/">Companion</a>
+        <a href="keymahub/privacy/">Privacy Policy</a>
       </div>
     </article>
 
@@ -169,13 +188,13 @@
         <img src="chatterbug/icon.png" width="60" height="60" alt="">
         <div>
           <h3>Chatterbug</h3>
-          <p>부모와 아이의 영어 회화</p>
+          <p>English conversation for parents and kids</p>
         </div>
       </div>
-      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li></ul>
-      <p class="card-body">부모와 아이가 공룡 캐릭터와 함께 영어 회화를 연습합니다. 다음 회화는 기기 안 AI 모델이 만들고, 학습 기록은 기기와 본인의 Google Drive에만 남습니다.</p>
+      <ul class="chips" aria-label="Platforms"><li>Android</li></ul>
+      <p class="card-body">Parents and kids practice English conversation together with a dinosaur character. An on-device AI model writes the next conversation, and learning records stay on the device and in your own Google Drive.</p>
       <div class="links">
-        <a href="chatterbug/privacy/">개인정보처리방침</a>
+        <a href="chatterbug/privacy/en/">Privacy Policy</a>
       </div>
     </article>
   </div>
@@ -183,19 +202,19 @@
 
 <section id="principles" class="principles">
   <div class="wrap">
-    <h2>만드는 방식</h2>
+    <h2>How we build</h2>
     <div class="principle-list">
       <div>
-        <h3>생활에서 출발</h3>
-        <p>매일 마주하는 불편에서 시작합니다. 흩어진 책, 책상 위 여러 기기, 아이와의 영어 공부처럼 가까운 문제를 풉니다.</p>
+        <h3>Start from daily life</h3>
+        <p>We begin with the small frustrations you run into every day: scattered books, a desk full of devices, English practice with your child.</p>
       </div>
       <div>
-        <h3>손이 덜 가게</h3>
-        <p>한 번 설정하면 알아서 동작하도록 만듭니다. 책은 자동으로 분류되고, 기기 전환은 단축키 하나로 끝납니다.</p>
+        <h3>Less to manage</h3>
+        <p>Set it up once and it takes care of itself. Books sort themselves, and switching devices takes one hotkey.</p>
       </div>
       <div>
-        <h3>믿고 쓸 수 있게</h3>
-        <p>권한은 필요한 것만 목적을 밝혀 요청하고, 사용자의 정보는 앱의 기능을 위해서만 씁니다.</p>
+        <h3>Built to be trusted</h3>
+        <p>We ask only for the permissions an app needs, explain why, and use your information only to make the app work.</p>
       </div>
     </div>
   </div>
@@ -203,8 +222,8 @@
 
 <section id="contact" class="wrap contact">
   <div class="section-head">
-    <h2>문의</h2>
-    <p>앱 사용이나 개인정보처리방침에 관한 문의는 메일로 보내 주세요.</p>
+    <h2>Contact</h2>
+    <p>For questions about the apps or our privacy policies, send us an email.</p>
   </div>
   <a class="button" href="mailto:dean@dean-lab.com">dean@dean-lab.com</a>
 </section>
@@ -213,10 +232,10 @@
 <footer>
   <div class="wrap">
     <span>Dean Laboratory</span>
-    <nav aria-label="앱">
-      <a href="pagora/ko/">Pagora</a>
-      <a href="keymahub/ko/">KeymaHub</a>
-      <a href="chatterbug/privacy/">Chatterbug</a>
+    <nav aria-label="Apps">
+      <a href="pagora/">Pagora</a>
+      <a href="keymahub/">KeymaHub</a>
+      <a href="chatterbug/privacy/en/">Chatterbug</a>
     </nav>
   </div>
 </footer>
