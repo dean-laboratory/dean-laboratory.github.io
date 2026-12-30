@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dean Laboratory</title>
+<meta name="description" content="Dean Laboratory는 매일 반복되는 일을 더 쉽고 빠르게 끝낼 수 있도록 돕는 앱을 만듭니다. 책 서재와 리더 Pagora, 키보드 마우스 공유 KeymaHub, 부모와 아이의 영어 회화 Chatterbug.">
+<link rel="canonical" href="https://apps.dean-lab.com/ko/">
+<link rel="alternate" hreflang="en" href="https://apps.dean-lab.com/">
+<link rel="alternate" hreflang="ko" href="https://apps.dean-lab.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://apps.dean-lab.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/icon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Dean Laboratory" href="/rss.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dean Laboratory">
+<meta property="og:title" content="Dean Laboratory">
+<meta property="og:description" content="일상의 번거로움을 덜어 주는 앱을 만듭니다.">
+<meta property="og:url" content="https://apps.dean-lab.com/ko/">
+<meta property="og:image" content="https://apps.dean-lab.com/icon.png">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+  :root { --bg: #F7F5F0; --ink: #1B1B1B; --text: #4A463F; --muted: #5C574E; --line: #E1DCD1; --soft: #EFE7D8; --accent: #8A6A2F; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Noto Sans KR", system-ui, sans-serif; font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: break-word; }
+  a { color: var(--accent); }
+  a:hover { color: #6B5122; }
+  h1, h2, h3, p { margin: 0; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+  .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
+  .brand { display: flex; align-items: center; gap: 10px; min-height: 44px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 18px; }
+  .brand img { width: 36px; height: 36px; }
+  .top nav { display: flex; flex-wrap: wrap; gap: 4px; }
+  .top nav a { padding: 10px 14px; color: var(--ink); text-decoration: none; font-weight: 500; }
+  .top-right { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+  .top .lang-nav { display: flex; align-items: center; gap: 0; margin-left: 8px; padding-left: 12px; border-left: 1px solid #CFC7B8; font-size: 14px; }
+  .top .lang-nav a, .top .lang-nav span { padding: 10px 8px; }
+  .top .lang-nav a { color: var(--muted); font-weight: 400; }
+  .top .lang-nav span { font-weight: 700; }
+
+  .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--accent); color: #FFFFFF; text-decoration: none; font-weight: 700; }
+  .button:hover { color: #FFFFFF; background: #6B5122; }
+  .button.ghost { background: none; border: 1px solid #CFC7B8; color: var(--ink); font-weight: 500; }
+  .button.ghost:hover { background: #EDE7DC; }
+
+  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 72px; }
+  .hero-text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+  .eyebrow { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; }
+  .hero h1 { font-size: 48px; line-height: 1.25; letter-spacing: -0.02em; }
+  .lead { max-width: 600px; font-size: 18px; color: var(--text); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .hero-mark { flex: 1 1 260px; display: flex; justify-content: center; }
+  .hero-mark div { width: 280px; height: 280px; border-radius: 50%; background: var(--soft); display: flex; align-items: center; justify-content: center; }
+  .hero-mark img { width: 200px; height: 200px; }
+
+  .section-head { display: flex; flex-direction: column; gap: 8px; }
+  h2 { font-size: 32px; line-height: 1.3; letter-spacing: -0.01em; }
+  .section-head p { color: var(--text); }
+
+  .apps { display: flex; flex-direction: column; gap: 28px; padding-top: 24px; padding-bottom: 72px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card { display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; }
+  .card-head { display: flex; align-items: center; gap: 14px; }
+  .card-head img { width: 60px; height: 60px; border-radius: 14px; }
+  .card-head img.bordered { border: 1px solid var(--line); }
+  .card h3 { font-size: 22px; line-height: 1.3; }
+  .card-head p { font-size: 14px; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
+  .chips li { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: #F1ECE2; color: var(--text); }
+  .card-body { flex-grow: 1; color: #2E2B26; }
+  .links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+  .links a { font-size: 15px; padding: 10px 0; }
+  .links a.primary { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: #FFFFFF; text-decoration: none; font-weight: 500; }
+  .links a.primary:hover { background: #3A3833; }
+
+  .principles { background: var(--soft); }
+  .principles .wrap { display: flex; flex-direction: column; gap: 28px; padding-top: 64px; padding-bottom: 64px; }
+  .principle-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+  .principle-list div { display: flex; flex-direction: column; gap: 8px; }
+  .principle-list h3 { font-size: 19px; }
+  .principle-list p { color: #3D3932; }
+
+  .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-top: 72px; padding-bottom: 72px; }
+  .contact .section-head { flex: 999 1 420px; min-width: 0; }
+
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 28px; padding-bottom: 40px; font-size: 14px; color: var(--muted); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+
+  @media (max-width: 600px) {
+    .hero { padding-top: 32px; gap: 32px; }
+    .hero h1 { font-size: 34px; }
+    .hero h1 br { display: none; }
+    .lead { font-size: 17px; }
+    .hero-mark div { width: 200px; height: 200px; }
+    .hero-mark img { width: 140px; height: 140px; }
+    h2 { font-size: 26px; }
+    .top { row-gap: 4px; }
+    .top-right { display: contents; }
+    .top .lang-nav { order: 1; margin-left: 0; padding-left: 0; border-left: 0; }
+    .top nav:not(.lang-nav) { order: 2; flex-basis: 100%; margin-left: -14px; }
+  }
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="../icon.png" alt="">Dean Laboratory</a>
+  <div class="top-right">
+    <nav aria-label="섹션">
+      <a href="#apps">앱</a>
+      <a href="#principles">만드는 방식</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <nav class="lang-nav" aria-label="언어">
+      <span aria-current="true">한국어</span>
+      <a href="../" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="hero-text">
+    <p class="eyebrow">DEAN LABORATORY</p>
+    <h1>일상의 번거로움을 덜어 주는 <br>앱을 만듭니다.</h1>
+    <p class="lead">Dean Laboratory는 매일 반복되는 일을 더 쉽고 빠르게 끝낼 수 있도록 돕는 서비스를 만듭니다. 흩어진 책을 한 서재로 모으고, 책상 위 여러 기기를 키보드 하나로 오가고, 아이와 함께 영어를 연습하는 일처럼 생활 가까이에 있는 문제에서 출발합니다.</p>
+    <div class="actions">
+      <a class="button" href="#apps">앱 둘러보기</a>
+      <a class="button ghost" href="mailto:dean@dean-lab.com">문의하기</a>
+    </div>
+  </div>
+  <div class="hero-mark">
+    <div><img src="../icon.png" width="200" height="200" alt="Dean Laboratory 진저브레드 쿠키 로고"></div>
+  </div>
+</section>
+
+<section id="apps" class="wrap apps">
+  <div class="section-head">
+    <h2>출시한 앱</h2>
+    <p>생활 속 불편을 하나씩 풀기 위해 만든 앱입니다.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="card-head">
+        <img src="../pagora/icon.png" width="60" height="60" alt="">
+        <div>
+          <h3>Pagora</h3>
+          <p>클라우드 책 서재와 리더</p>
+        </div>
+      </div>
+      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li></ul>
+      <p class="card-body">OneDrive, Dropbox, NAS, 기기 폴더에 흩어진 PDF, 만화, EPUB을 한 서재로 모아 자동으로 분류하고, 책마다 읽던 쪽부터 열어 줍니다.</p>
+      <div class="links">
+        <a class="primary" href="../pagora/ko/">소개 페이지</a>
+        <a href="https://play.google.com/store/apps/details?id=app.pagora.android">Google Play</a>
+        <a href="../pagora/privacy/ko/">개인정보처리방침</a>
+        <a href="../pagora/ko/terms/">서비스 약관</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <img class="bordered" src="../keymahub/icon.png" width="60" height="60" alt="">
+        <div>
+          <h3>KeymaHub</h3>
+          <p>키보드 마우스 공유</p>
+        </div>
+      </div>
+      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li><li>Windows</li><li>Linux</li></ul>
+      <p class="card-body">키보드, 마우스 하나로 PC, Mac, 태블릿, 아이패드를 블루투스로 오가며 제어합니다. Windows, Linux용 Companion을 설치하면 폰과 클립보드를 공유하고 파일도 주고받습니다.</p>
+      <div class="links">
+        <a class="primary" href="../keymahub/ko/">소개 페이지</a>
+        <a href="https://play.google.com/store/apps/details?id=app.keymahub">Google Play</a>
+        <a href="../keymahub/companion/ko/">Companion</a>
+        <a href="../keymahub/privacy/ko/">개인정보처리방침</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <img src="../chatterbug/icon.png" width="60" height="60" alt="">
+        <div>
+          <h3>Chatterbug</h3>
+          <p>부모와 아이의 영어 회화</p>
+        </div>
+      </div>
+      <ul class="chips" aria-label="지원 플랫폼"><li>Android</li></ul>
+      <p class="card-body">부모와 아이가 공룡 캐릭터와 함께 영어 회화를 연습합니다. 다음 회화는 기기 안 AI 모델이 만들고, 학습 기록은 기기와 본인의 Google Drive에만 남습니다.</p>
+      <div class="links">
+        <a href="../chatterbug/privacy/">개인정보처리방침</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="principles" class="principles">
+  <div class="wrap">
+    <h2>만드는 방식</h2>
+    <div class="principle-list">
+      <div>
+        <h3>생활에서 출발</h3>
+        <p>매일 마주하는 불편에서 시작합니다. 흩어진 책, 책상 위 여러 기기, 아이와의 영어 공부처럼 가까운 문제를 풉니다.</p>
+      </div>
+      <div>
+        <h3>손이 덜 가게</h3>
+        <p>한 번 설정하면 알아서 동작하도록 만듭니다. 책은 자동으로 분류되고, 기기 전환은 단축키 하나로 끝납니다.</p>
+      </div>
+      <div>
+        <h3>믿고 쓸 수 있게</h3>
+        <p>권한은 필요한 것만 목적을 밝혀 요청하고, 사용자의 정보는 앱의 기능을 위해서만 씁니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <div class="section-head">
+    <h2>문의</h2>
+    <p>앱 사용이나 개인정보처리방침에 관한 문의는 메일로 보내 주세요.</p>
+  </div>
+  <a class="button" href="mailto:dean@dean-lab.com">dean@dean-lab.com</a>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Dean Laboratory</span>
+    <nav aria-label="앱">
+      <a href="../pagora/ko/">Pagora</a>
+      <a href="../keymahub/ko/">KeymaHub</a>
+      <a href="../chatterbug/privacy/">Chatterbug</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
